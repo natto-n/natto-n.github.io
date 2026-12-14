@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="時給メモの使い方、給与と休憩の計算、夜勤の集計、履歴の編集・削除、お問い合わせ方法。">
+<title>サポート | 時給メモ</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:light dark; --ink:#103432;--sub:#425d5b;--accent:#00685c;--edge:#cce0dc;--soft:#def5ed;--paper:#fcfefd;--btn:#016b5e;--ring:#be7b00}
+@media(prefers-color-scheme:dark){:root{--ink:#e7f9f6;--sub:#bcd9d3;--accent:#74e7ce;--edge:#31504a;--soft:#123c36;--paper:#0c1e1d;--btn:#00685d;--ring:#ffd274}}
+body{margin:0 auto;padding:0 24px;max-width:794px;background:var(--paper);color:var(--ink);font:1rem/1.83 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;overflow-wrap:anywhere} a{color:var(--accent);text-underline-offset:4px}a:focus-visible,summary:focus-visible{outline:3px solid var(--ring);outline-offset:4px}nav,footer,.brand,aside{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav,footer{padding:20px 0;font-size:.91rem}nav a{font-weight:650;text-decoration:none}nav a:hover,summary:hover{text-decoration:underline}.brand{font-size:1.2rem;color:var(--ink);letter-spacing:.02em}header{margin:21px 0 25px}h1{font-size:clamp(1.64rem,5.7vw,2.38rem);letter-spacing:-.032em;line-height:1.36;margin:0 0 14px;word-break:keep-all;overflow-wrap:anywhere}p{margin:0;color:var(--sub)}p+p{margin-top:10px}h2{font-size:1.2rem;margin:0 0 9px;line-height:1.56}.calc,aside{padding:clamp(20px,4vw,30px);background:var(--soft);border-radius:22px;margin:24px 0 34px}.calc{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}.calc p{color:var(--ink)}.calc strong{font-size:2.5rem;letter-spacing:-.034em;font-variant-numeric:tabular-nums;line-height:1.23}.calc b{color:var(--accent);font-size:1.08rem;display:block}.calc small{font-size:1rem;margin-left:5px}details,section{border-top:1px solid var(--edge)}section{padding:24px 0}summary{list-style:none;cursor:pointer;padding:20px 0;font-weight:650;line-height:1.63;display:flex;align-items:center;justify-content:space-between;gap:15px}summary::-webkit-details-marker{display:none}summary:after{content:'＋';color:var(--accent);font-size:1.25rem}details[open] summary:after{content:'−'}details[open]{padding-bottom:24px}details[open] summary{padding-bottom:9px}details p{max-width:660px}aside{display:block;margin-bottom:24px}aside a{font-weight:600}.button{display:inline-block;text-decoration:none;padding:11px 19px;color:white;background:var(--btn);border-radius:12px;margin:16px 0 12px}.button:hover{filter:brightness(1.12)}address{font-size:.94rem;font-style:normal;color:var(--sub)}footer{border-top:1px solid var(--edge);color:var(--sub);margin-bottom:24px}.date{font-size:.91rem;margin-top:13px}
+@media(max-width:440px){body{padding:0 18px}nav{padding:16px 0}nav svg{width:36px;height:36px}header{margin-top:15px}.calc{gap:17px}.calc strong{font-size:2.15rem}.button{width:100%;text-align:center}.brand{gap:9px}}
+</style>
+</head>
+<body>
+<nav aria-label="サイト内"><a href="./" class="brand"><svg width="42" height="42" viewBox="0 0 84 84" aria-hidden="true"><rect width="84" height="84" rx="19" fill="#00746a"/><circle cx="37" cy="37" r="27" fill="white"/><circle cx="37" cy="37" r="22" fill="none" stroke="#c1e8df" stroke-width="2"/><path d="M27 27l10 10 12-9" fill="none" stroke="#074e4a" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="57" cy="57" r="17" fill="#ffcf52" stroke="#eca935" stroke-width="2"/><path d="M51 49l6 8 6-8m-6 8v9m-6-9h12m-12 4h12" stroke="#074e4a" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>時給メモ</a><a href="#contact">お問い合わせ</a></nav>
+<main><header><h1>時給メモのサポート</h1>
+<p>時給と出退勤時刻、休憩を入力すると、実働時間と給与の目安が表示されます。「勤務を記録」を押すと、月の合計に反映されます。</p></header>
+<div class="calc"><p><b>時給1,200円の場合</b>9:00〜18:00・休憩60分</p><div><b>実働8時間</b><strong>9,600</strong><small>円</small></div></div>
+<h2>よくある質問</h2>
+<details open><summary>給与はどう計算していますか？</summary><p>出勤から退勤までの時間から休憩を引き、実働分数に時給を掛けて60で割ります。勤務ごとに1円未満を四捨五入します。深夜・残業・休日の割増、交通費、税金や社会保険料は含みません。</p></details>
+<details><summary>日給から時給に換算するには？</summary><p>「時給」をタップし、「日給を入力」を選びます。日給10,000円で実働7時間の場合、時給の目安は1,429円です。月の合計には元の日給を使います。</p></details>
+<details><summary>休憩を20分にするには？</summary><p>「休憩」の右にある数字をタップし、20と入力してください。ボタンにない休憩時間も1分単位で入力できます。</p></details>
+<details><summary>日付をまたぐ勤務はどの月に含まれますか？</summary><p>退勤が出勤より早い時刻なら翌日の退勤として計算します。例えば12月31日の22時から1月1日の2時までの勤務は、出勤した12月に集計します。日時は日本時間です。</p></details>
+<details><summary>勤務を保存できないのはなぜですか？</summary><p>勤務時間が既存の記録と重なっていないか、前日の夜勤も含めてご確認ください。出勤と退勤が同じ時刻の場合や、休憩が勤務時間以上の場合は記録できません。</p></details>
+<details><summary>勤務を修正・削除するには？</summary><p>「履歴」から月を選び、変更したい勤務をタップします。編集後に「変更を保存」を押してください。削除する場合は画面右上のごみ箱をタップします。</p></details>
+<details><summary>画面をダークモードにするには？</summary><p>左上の歯車をタップして「ダーク」を選びます。「端末に合わせる」を選ぶと、iPhoneの外観設定に連動します。</p></details>
+<details><summary>機種変更後も記録は使えますか？</summary><p>勤務履歴は端末のアプリ内に保存されます。アプリ独自のアカウントによる同期機能はありません。機種変更前にiPhoneのバックアップ設定を確認し、必要な記録をお手元にお控えください。</p></details>
+<aside id="contact"><h2>お問い合わせ</h2>
+<p>不具合のご報告には、iPhoneの機種、iOSのバージョン、問題が起きたときの操作をお書きください。勤務先や給与など、個人が特定できる情報の記載は不要です。</p>
+<a class="button" href="mailto:yumadesign1124@gmail.com?subject=%E6%99%82%E7%B5%A6%E3%83%A1%E3%83%A2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+<address>開発者　Yuma Maeda<br><a href="mailto:yumadesign1124@gmail.com?subject=%E6%99%82%E7%B5%A6%E3%83%A1%E3%83%A2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">yumadesign1124@gmail.com</a></address></aside></main>
+<footer><span>© 2026 Yuma Maeda</span><a href="privacy.html">プライバシーポリシー</a></footer>
+</body>
+</html>
