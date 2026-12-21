@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Natto Apps | Yuma Maeda のアプリ作品集</title>
+  <meta name="description" content="Yuma Maeda がひとりでつくる iPhone・iPad アプリの作品集。いろさんぽ、SleepTrain、Focus Garden、文字数カウントメモなど、暮らしの道具とゲームを紹介します。">
+  <link rel="canonical" href="https://natto-n.github.io/">
+  <meta property="og:url" content="https://natto-n.github.io/">
+  <meta property="og:title" content="Natto Apps | Yuma Maeda のアプリ作品集">
+  <meta property="og:description" content="メモ帳から、眠るあいだに旅する夜行列車まで。個人でつくったiOSアプリを紹介します。">
+  <meta property="og:image" content="https://natto-n.github.io/assets/coast.png">
+  <meta property="og:image:alt" content="海沿いを走る赤い電車と Natto Apps のロゴのドット絵">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fffcef">
+  <link rel="icon" href="assets/natto.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/dot.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("natto-color")==="night")document.documentElement.dataset.theme="night"}catch{}</script>
+  <script defer src="assets/site.js"></script>
+  <script defer src="assets/landscape.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#apps">アプリ一覧へ移動</a>
+  <header>
+    <div class="wrap head">
+      <a class="identity" href="#top" aria-label="Natto Apps ホーム"><img src="assets/natto.svg" alt="" width="38" height="42"><svg class="lettering" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 83 14" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 0h3v1H0ZM7 0h3v1H7ZM49 0h6v1H49ZM0 1h4v1H0ZM7 1h3v1H7ZM21 1h3v1H21ZM28 1h3v1H28ZM48 1h8v1H48ZM0 2h4v1H0ZM7 2h3v1H7ZM21 2h3v1H21ZM28 2h3v1H28ZM47 2h4v1H47ZM53 2h4v1H53ZM0 3h5v1H0ZM7 3h3v1H7ZM12 3h6v1H12ZM20 3h6v1H20ZM27 3h6v1H27ZM35 3h6v1H35ZM47 3h3v1H47ZM54 3h3v1H54ZM58 3h2v1H58ZM61 3h4v1H61ZM67 3h2v1H67ZM70 3h4v1H70ZM77 3h6v1H77ZM0 4h6v1H0ZM7 4h3v1H7ZM12 4h7v1H12ZM20 4h6v1H20ZM27 4h6v1H27ZM34 4h8v1H34ZM47 4h3v1H47ZM54 4h3v1H54ZM58 4h8v1H58ZM67 4h8v1H67ZM76 4h7v1H76ZM0 5h3v1H0ZM4 5h6v1H4ZM16 5h3v1H16ZM21 5h3v1H21ZM28 5h3v1H28ZM34 5h3v1H34ZM39 5h3v1H39ZM47 5h10v1H47ZM58 5h3v1H58ZM63 5h3v1H63ZM67 5h3v1H67ZM72 5h3v1H72ZM76 5h3v1H76ZM0 6h3v1H0ZM5 6h5v1H5ZM12 6h7v1H12ZM21 6h3v1H21ZM28 6h3v1H28ZM34 6h3v1H34ZM39 6h3v1H39ZM47 6h10v1H47ZM58 6h3v1H58ZM63 6h3v1H63ZM67 6h3v1H67ZM72 6h3v1H72ZM77 6h5v1H77ZM0 7h3v1H0ZM6 7h4v1H6ZM11 7h3v1H11ZM16 7h3v1H16ZM21 7h3v1H21ZM28 7h3v1H28ZM34 7h3v1H34ZM39 7h3v1H39ZM47 7h3v1H47ZM54 7h3v1H54ZM58 7h3v1H58ZM63 7h3v1H63ZM67 7h3v1H67ZM72 7h3v1H72ZM78 7h5v1H78ZM0 8h3v1H0ZM6 8h4v1H6ZM11 8h3v1H11ZM16 8h3v1H16ZM21 8h3v1H21ZM28 8h3v1H28ZM34 8h3v1H34ZM39 8h3v1H39ZM47 8h3v1H47ZM54 8h3v1H54ZM58 8h3v1H58ZM63 8h3v1H63ZM67 8h3v1H67ZM72 8h3v1H72ZM80 8h3v1H80ZM0 9h3v1H0ZM7 9h3v1H7ZM11 9h8v1H11ZM21 9h5v1H21ZM28 9h5v1H28ZM34 9h8v1H34ZM47 9h3v1H47ZM54 9h3v1H54ZM58 9h8v1H58ZM67 9h8v1H67ZM76 9h7v1H76ZM0 10h3v1H0ZM7 10h3v1H7ZM12 10h4v1H12ZM17 10h2v1H17ZM22 10h4v1H22ZM29 10h4v1H29ZM35 10h6v1H35ZM47 10h3v1H47ZM54 10h3v1H54ZM58 10h7v1H58ZM67 10h7v1H67ZM76 10h6v1H76ZM58 11h3v1H58ZM67 11h3v1H67ZM58 12h3v1H58ZM67 12h3v1H67ZM58 13h3v1H58ZM67 13h3v1H67Z"/></svg></a>
+      <nav aria-label="メイン" id="menu">
+        <a href="#apps">アプリ一覧</a>
+        <a href="#about">プロフィール</a>
+        <a href="#contact"><svg class="ic ic-mail" viewBox="0 0 18 14" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path fill-rule="evenodd" d="M0 0h18v14H0zM2 2v10h14V2zm0 0h2v2h2v2h2v1h2V6h2V4h2V2h2v3h-2v2h-2v1h-2v1H8V8H6V7H4V5H2z" fill="currentColor"/></svg>お問い合わせ</a>
+      </nav>
+      <div class="settings">
+        <button type="button" class="icon-button" id="theme" aria-label="夜の景色に切り替える"><svg class="ic ic-moon" viewBox="0 0 18 18" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M7 1h5v2h-2v5h2v2h4v3h-2v2h-2v1H5v-1H3v-2H2v-2H1V6h1V4h2V2h3z" fill="currentColor"/><path d="M6 3h2v6h2v2h2v1h2v1h-3v1H6v-1H4v-2H3V6h1V5h2z" fill="#ffcc47"/><path d="M14 1h1v2h2v1h-2v2h-1V4h-2V3h2z" fill="currentColor"/></svg><svg class="ic ic-sun" viewBox="0 0 18 18" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M8 0h2v3H8zM8 15h2v3H8zM0 8h3v2H0zM15 8h3v2h-3zM2 2h2v2H2zM14 2h2v2h-2zM2 14h2v2H2zM14 14h2v2h-2zM6 4h6v2h2v6h-2v2H6v-2H4V6h2z" fill="#ffce59"/></svg></button>
+        <button type="button" class="icon-button" id="menuToggle" aria-expanded="false" aria-controls="menu" aria-label="メニューを開く"><svg class="ic ic-menu" viewBox="0 0 16 14" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M0 0h16v2H0zM0 6h16v2H0zM0 12h16v2H0z" fill="currentColor"/></svg><svg class="ic ic-cross" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M0 0h3v2h2v2h2V2h2V0h3v3h-2v2H8v2h2v2h2v3H9v-2H7V8H5v2H3v2H0V9h2V7h2V5H2V3H0Z" fill="currentColor"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="mast" aria-labelledby="brandtitle">
+      <canvas aria-hidden="true" id="coast"></canvas>
+      <div class="wrap stage">
+        <div class="intro">
+          <h1 id="brandtitle"><span class="sr">Natto Apps</span><svg class="lettering" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 94 17" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="#172b47" d="M0 0h5v1H0ZM7 0h5v1H7ZM54 0h8v1H54ZM0 1h1v1H0ZM4 1h2v1H4ZM7 1h1v1H7ZM11 1h1v1H11ZM23 1h5v1H23ZM31 1h5v1H31ZM53 1h2v1H53ZM61 1h2v1H61ZM0 2h1v1H0ZM5 2h1v1H5ZM7 2h1v1H7ZM11 2h1v1H11ZM23 2h1v1H23ZM27 2h1v1H27ZM31 2h1v1H31ZM35 2h1v1H35ZM52 2h2v1H52ZM62 2h2v1H62ZM0 3h1v1H0ZM5 3h3v1H5ZM11 3h1v1H11ZM13 3h8v1H13ZM22 3h2v1H22ZM27 3h5v1H27ZM35 3h3v1H35ZM39 3h8v1H39ZM52 3h1v1H52ZM57 3h2v1H57ZM63 3h10v1H63ZM74 3h9v1H74ZM85 3h8v1H85ZM0 4h1v1H0ZM6 4h2v1H6ZM11 4h1v1H11ZM13 4h1v1H13ZM20 4h3v1H20ZM29 4h2v1H29ZM37 4h3v1H37ZM46 4h2v1H46ZM52 4h1v1H52ZM56 4h4v1H56ZM63 4h2v1H63ZM67 4h1v1H67ZM72 4h3v1H72ZM77 4h1v1H77ZM82 4h4v1H82ZM92 4h1v1H92ZM0 5h1v1H0ZM7 5h1v1H7ZM11 5h1v1H11ZM13 5h1v1H13ZM21 5h2v1H21ZM29 5h2v1H29ZM37 5h2v1H37ZM47 5h1v1H47ZM52 5h1v1H52ZM56 5h4v1H56ZM63 5h2v1H63ZM73 5h2v1H73ZM83 5h2v1H83ZM92 5h1v1H92ZM0 6h1v1H0ZM4 6h1v1H4ZM11 6h1v1H11ZM13 6h5v1H13ZM21 6h3v1H21ZM27 6h5v1H27ZM35 6h4v1H35ZM42 6h2v1H42ZM47 6h1v1H47ZM52 6h1v1H52ZM63 6h2v1H63ZM68 6h2v1H68ZM73 6h2v1H73ZM78 6h2v1H78ZM83 6h2v1H83ZM88 6h5v1H88ZM0 7h1v1H0ZM4 7h2v1H4ZM11 7h3v1H11ZM21 7h3v1H21ZM27 7h5v1H27ZM35 7h4v1H35ZM42 7h2v1H42ZM47 7h1v1H47ZM52 7h1v1H52ZM63 7h2v1H63ZM68 7h2v1H68ZM73 7h2v1H73ZM78 7h2v1H78ZM83 7h3v1H83ZM91 7h2v1H91ZM0 8h1v1H0ZM4 8h3v1H4ZM11 8h2v1H11ZM16 8h2v1H16ZM21 8h1v1H21ZM23 8h1v1H23ZM27 8h1v1H27ZM31 8h1v1H31ZM35 8h1v1H35ZM38 8h1v1H38ZM42 8h2v1H42ZM47 8h1v1H47ZM52 8h1v1H52ZM56 8h4v1H56ZM63 8h2v1H63ZM68 8h2v1H68ZM73 8h2v1H73ZM78 8h2v1H78ZM83 8h4v1H83ZM92 8h1v1H92ZM0 9h1v1H0ZM4 9h3v1H4ZM11 9h2v1H11ZM16 9h2v1H16ZM21 9h1v1H21ZM23 9h1v1H23ZM27 9h3v1H27ZM31 9h1v1H31ZM35 9h4v1H35ZM42 9h2v1H42ZM47 9h1v1H47ZM52 9h1v1H52ZM56 9h4v1H56ZM63 9h2v1H63ZM68 9h2v1H68ZM73 9h2v1H73ZM78 9h2v1H78ZM83 9h6v1H83ZM92 9h1v1H92ZM0 10h1v1H0ZM4 10h1v1H4ZM6 10h2v1H6ZM11 10h2v1H11ZM21 10h1v1H21ZM23 10h1v1H23ZM29 10h1v1H29ZM31 10h1v1H31ZM37 10h2v1H37ZM47 10h1v1H47ZM52 10h1v1H52ZM56 10h1v1H56ZM59 10h1v1H59ZM63 10h2v1H63ZM73 10h2v1H73ZM83 10h2v1H83ZM92 10h1v1H92ZM0 11h1v1H0ZM4 11h1v1H4ZM6 11h2v1H6ZM11 11h3v1H11ZM18 11h1v1H18ZM21 11h1v1H21ZM23 11h2v1H23ZM29 11h1v1H29ZM31 11h2v1H31ZM37 11h3v1H37ZM46 11h2v1H46ZM52 11h1v1H52ZM56 11h1v1H56ZM59 11h1v1H59ZM63 11h2v1H63ZM72 11h3v1H72ZM82 11h3v1H82ZM91 11h2v1H91ZM0 12h5v1H0ZM7 12h15v1H7ZM23 12h7v1H23ZM31 12h17v1H31ZM52 12h5v1H52ZM59 12h6v1H59ZM68 12h7v1H68ZM78 12h15v1H78ZM0 13h5v1H0ZM7 13h5v1H7ZM13 13h9v1H13ZM24 13h6v1H24ZM32 13h6v1H32ZM39 13h8v1H39ZM52 13h5v1H52ZM59 13h6v1H59ZM68 13h5v1H68ZM74 13h1v1H74ZM78 13h5v1H78ZM84 13h8v1H84ZM64 14h1v1H64ZM68 14h1v1H68ZM74 14h1v1H74ZM78 14h1v1H78ZM64 15h5v1H64ZM74 15h5v1H74ZM64 16h5v1H64ZM74 16h5v1H74Z"/><path fill="#fffdf0" d="M1 1h3v1H1ZM8 1h3v1H8ZM55 1h6v1H55ZM1 2h4v1H1ZM8 2h3v1H8ZM24 2h3v1H24ZM32 2h3v1H32ZM54 2h8v1H54ZM1 3h4v1H1ZM8 3h3v1H8ZM24 3h3v1H24ZM32 3h3v1H32ZM53 3h4v1H53ZM59 3h4v1H59ZM1 4h5v1H1ZM8 4h3v1H8ZM14 4h6v1H14ZM23 4h6v1H23ZM31 4h6v1H31ZM40 4h6v1H40ZM53 4h3v1H53ZM60 4h3v1H60ZM65 4h2v1H65ZM68 4h4v1H68ZM75 4h2v1H75ZM78 4h4v1H78ZM86 4h6v1H86ZM1 5h6v1H1ZM8 5h3v1H8ZM14 5h7v1H14ZM23 5h6v1H23ZM31 5h6v1H31ZM39 5h8v1H39ZM53 5h3v1H53ZM60 5h3v1H60ZM65 5h8v1H65ZM75 5h8v1H75ZM85 5h7v1H85ZM1 6h3v1H1ZM6 6h5v1H6ZM18 6h3v1H18ZM24 6h3v1H24ZM32 6h3v1H32ZM39 6h3v1H39ZM44 6h3v1H44ZM53 6h10v1H53ZM65 6h3v1H65ZM70 6h3v1H70ZM75 6h3v1H75ZM80 6h3v1H80ZM86 6h2v1H86ZM1 7h3v1H1ZM7 7h4v1H7ZM14 7h2v1H14ZM18 7h3v1H18ZM24 7h3v1H24ZM32 7h3v1H32ZM39 7h3v1H39ZM44 7h3v1H44ZM53 7h3v1H53ZM60 7h3v1H60ZM65 7h3v1H65ZM70 7h3v1H70ZM75 7h3v1H75ZM80 7h3v1H80ZM87 7h4v1H87ZM1 8h3v1H1ZM7 8h4v1H7ZM13 8h3v1H13ZM18 8h3v1H18ZM24 8h3v1H24ZM32 8h3v1H32ZM39 8h3v1H39ZM44 8h3v1H44ZM53 8h3v1H53ZM60 8h3v1H60ZM65 8h3v1H65ZM70 8h3v1H70ZM75 8h3v1H75ZM80 8h3v1H80ZM89 8h3v1H89ZM1 9h3v1H1ZM8 9h3v1H8ZM13 9h3v1H13ZM18 9h3v1H18ZM24 9h3v1H24ZM32 9h3v1H32ZM39 9h3v1H39ZM44 9h3v1H44ZM53 9h3v1H53ZM60 9h3v1H60ZM65 9h3v1H65ZM70 9h3v1H70ZM75 9h3v1H75ZM80 9h3v1H80ZM89 9h3v1H89ZM1 10h3v1H1ZM8 10h3v1H8ZM14 10h4v1H14ZM19 10h2v1H19ZM25 10h4v1H25ZM33 10h4v1H33ZM40 10h6v1H40ZM53 10h3v1H53ZM60 10h3v1H60ZM65 10h7v1H65ZM75 10h7v1H75ZM85 10h6v1H85ZM65 11h3v1H65ZM75 11h3v1H75ZM65 12h3v1H65ZM75 12h3v1H75ZM65 13h3v1H65ZM75 13h3v1H75Z"/><path fill="#ffcd58" d="M5 6h1v1H5ZM85 6h1v1H85ZM6 7h1v1H6ZM16 7h2v1H16ZM56 7h4v1H56ZM86 7h1v1H86ZM87 8h2v1H87ZM7 9h1v1H7ZM13 10h1v1H13ZM18 10h1v1H18ZM24 10h1v1H24ZM32 10h1v1H32ZM39 10h1v1H39ZM46 10h1v1H46ZM72 10h1v1H72ZM82 10h1v1H82ZM91 10h1v1H91ZM1 11h3v1H1ZM8 11h3v1H8ZM14 11h4v1H14ZM19 11h2v1H19ZM25 11h4v1H25ZM33 11h4v1H33ZM40 11h6v1H40ZM53 11h3v1H53ZM60 11h3v1H60ZM68 11h4v1H68ZM78 11h4v1H78ZM85 11h6v1H85ZM65 14h3v1H65ZM75 14h3v1H75Z"/></svg></h1>
+          <p>ひとりでつくる、暮らしの道具とゲーム。</p>
+          <a class="button hero-button" href="#apps">アプリを見る <svg class="ic ic-down" viewBox="0 0 12 9" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M0 0h3v2h2v2h2V2h2V0h3v3h-2v2H8v2H7v2H5V7H4V5H2V3H0z" fill="currentColor"/></svg></a>
+        </div>
+      </div>
+      <button type="button" id="motion" aria-label="風景の動きを止める"><svg class="ic ic-pause" viewBox="0 0 10 10" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M1 0h3v10H1zM6 0h3v10H6z" fill="currentColor"/></svg><svg class="ic ic-play" viewBox="0 0 10 10" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M1 0h2v1h2v1h2v1h2v1h1v2H9v1H7v1H5v1H3v1H1z" fill="currentColor"/></svg></button>
+    </section>
+
+    <section id="apps" class="wrap catalog" aria-labelledby="apps-heading">
+      <div class="toolbar">
+        <h2 id="apps-heading"><svg class="ic ic-pad" viewBox="0 0 22 14" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 1h16v1h1v2h1v3h1v5h-1v1h-1v1h-4v-1h-1v-1h-1v-1H8v1H7v1H6v1H2v-1H1v-1H0V7h1V4h1V2h1Z" fill="#172b47"/><path d="M4 2h14v1h1v2h1v3h1v3h-1v1h-4v-1h-1V9H7v2H6v1H2v-1H1V8h1V5h1V3h1z" fill="#ffcb46"/><path d="M4 2h14v1H4z" fill="#fff7c6"/><path d="M5 4h2v2h2v2H7v2H5V8H3V6h2zM13 7h2v2h-2zm3-3h2v2h-2z" fill="#172b47"/></svg><svg class="lettering" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 14" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M2 0h6v1H2ZM1 1h8v1H1ZM0 2h4v1H0ZM6 2h4v1H6ZM0 3h3v1H0ZM7 3h3v1H7ZM11 3h2v1H11ZM14 3h4v1H14ZM20 3h2v1H20ZM23 3h4v1H23ZM30 3h6v1H30ZM0 4h3v1H0ZM7 4h3v1H7ZM11 4h8v1H11ZM20 4h8v1H20ZM29 4h7v1H29ZM0 5h10v1H0ZM11 5h3v1H11ZM16 5h3v1H16ZM20 5h3v1H20ZM25 5h3v1H25ZM29 5h3v1H29ZM0 6h10v1H0ZM11 6h3v1H11ZM16 6h3v1H16ZM20 6h3v1H20ZM25 6h3v1H25ZM30 6h5v1H30ZM0 7h3v1H0ZM7 7h3v1H7ZM11 7h3v1H11ZM16 7h3v1H16ZM20 7h3v1H20ZM25 7h3v1H25ZM31 7h5v1H31ZM0 8h3v1H0ZM7 8h3v1H7ZM11 8h3v1H11ZM16 8h3v1H16ZM20 8h3v1H20ZM25 8h3v1H25ZM33 8h3v1H33ZM0 9h3v1H0ZM7 9h3v1H7ZM11 9h8v1H11ZM20 9h8v1H20ZM29 9h7v1H29ZM0 10h3v1H0ZM7 10h3v1H7ZM11 10h7v1H11ZM20 10h7v1H20ZM29 10h6v1H29ZM11 11h3v1H11ZM20 11h3v1H20ZM11 12h3v1H11ZM20 12h3v1H20ZM11 13h3v1H11ZM20 13h3v1H20Z"/></svg><span>アプリ一覧</span></h2>
+        <div class="filters" role="group" aria-label="カテゴリーで絞り込む">
+          <button type="button" data-filter="all" aria-pressed="true">すべて</button>
+          <button type="button" data-filter="ツール" aria-pressed="false">ツール</button>
+          <button type="button" data-filter="くらし" aria-pressed="false">くらし</button>
+          <button type="button" data-filter="おでかけ" aria-pressed="false">おでかけ</button>
+          <button type="button" data-filter="ゲーム" aria-pressed="false">ゲーム</button>
+        </div>
+      </div>
+      <div id="result" class="sr" role="status"></div>
+      <div class="grid">
+        <article class="app" data-key="iro" data-category="おでかけ">
+          <a class="art" href="#app-iro" tabindex="-1" aria-hidden="true"><img src="assets/iro.png" width="128" height="59" alt="" fetchpriority="high"></a>
+          <div class="info">
+            <h3>いろさんぽ</h3>
+            <p>散歩で見つけた色をカメラで集めて、ドット絵のぬりえを完成させよう。</p>
+            <div class="actions">
+              <a class="store" href="https://apps.apple.com/jp/app/id6846720567" target="_blank" rel="noopener noreferrer" aria-label="いろさんぽをApp Storeでダウンロード"><svg class="ic ic-download" viewBox="0 0 14 14" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M6 0h2v6h2V4h2v3h-2v2H8v2H6V9H4V7H2V4h2v2h2zM0 10h2v2h10v-2h2v4H0z" fill="currentColor"/></svg> App Store</a>
+              <a class="more" href="#app-iro" aria-label="いろさんぽの詳細を見る" aria-haspopup="dialog">詳細を見る <svg class="ic ic-next" viewBox="0 0 12 11" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M5 0h2v2h2v2h2v3H9v2H7v2H5V9h1V7H0V4h6V2H5z" fill="currentColor"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <p>空の青、ポストの赤、公園の葉っぱの緑。ぬりえで欲しい色にカメラを向けると、その色の部分だけが色づきます。いつも通る道で、まだ使ったことのない色を探してみてください。</p>
+            <ul><li>見つけた色は全300色の図鑑に記録。</li><li>5枚のぬりえで、街や海辺の景色を少しずつ完成。</li></ul>
+            <div class="more-links"><a class="out" href="IroSanpo/support.html" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="IroSanpo/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div>
+          </template>
+        </article>
+        <article class="app" data-key="sleep" data-category="くらし">
+          <a class="art" href="#app-sleep" tabindex="-1" aria-hidden="true"><img src="assets/sleep.png" width="128" height="59" alt="" fetchpriority="high"></a>
+          <div class="info">
+            <h3>SleepTrain</h3>
+            <p>眠った時間だけ夜行列車が走ります。目が覚めたら、次の駅の景色が待っています。</p>
+            <div class="actions">
+              <a class="store" href="https://apps.apple.com/jp/app/id6846426527" target="_blank" rel="noopener noreferrer" aria-label="SleepTrainをApp Storeでダウンロード"><svg class="ic ic-download" viewBox="0 0 14 14" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M6 0h2v6h2V4h2v3h-2v2H8v2H6V9H4V7H2V4h2v2h2zM0 10h2v2h10v-2h2v4H0z" fill="currentColor"/></svg> App Store</a>
+              <a class="more" href="#app-sleep" aria-label="SleepTrainの詳細を見る" aria-haspopup="dialog">詳細を見る <svg class="ic ic-next" viewBox="0 0 12 11" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M5 0h2v2h2v2h2v3H9v2H7v2H5V9h1V7H0V4h6V2H5z" fill="currentColor"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <p>おやすみ前に音を選んで出発。列車は1時間で100kmずつ進み、朝になると車窓の景色が変わります。次の夜は、前の晩にたどり着いた場所から旅の続きを。</p>
+            <ul><li>東京から出発して、日本各地の47駅をめぐる旅。</li><li>朝の旅だよりで、移動距離や到着駅を振り返れます。</li></ul>
+            <div class="more-links"><a class="out" href="SleepTrain/support.html" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="SleepTrain/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div>
+          </template>
+        </article>
+        <article class="app" data-key="garden" data-category="ツール">
+          <a class="art" href="#app-garden" tabindex="-1" aria-hidden="true"><img src="assets/garden.png" width="128" height="59" alt="" fetchpriority="high"></a>
+          <div class="info">
+            <h3>Focus Garden</h3>
+            <p>集中した時間が、小さな庭に。勉強や仕事をしながら花を育てるタイマーです。</p>
+            <div class="actions">
+              <a class="store" href="https://apps.apple.com/jp/app/id6836787633" target="_blank" rel="noopener noreferrer" aria-label="Focus GardenをApp Storeでダウンロード"><svg class="ic ic-download" viewBox="0 0 14 14" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M6 0h2v6h2V4h2v3h-2v2H8v2H6V9H4V7H2V4h2v2h2zM0 10h2v2h10v-2h2v4H0z" fill="currentColor"/></svg> App Store</a>
+              <a class="more" href="#app-garden" aria-label="Focus Gardenの詳細を見る" aria-haspopup="dialog">詳細を見る <svg class="ic ic-next" viewBox="0 0 12 11" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M5 0h2v2h2v2h2v3H9v2H7v2H5V9h1V7H0V4h6V2H5z" fill="currentColor"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <p>机に向かった時間を、窓の外に見える庭のように残せるタイマーです。集中を終えるたびにもらえるコインで、家の外壁や屋根を自分好みに着替えられます。</p>
+            <ul><li>読書や勉強に合わせて、集中する時間を設定。</li><li>積み重ねた時間に応じて、24種類の花が登場。</li></ul>
+            <div class="more-links"><a class="out" href="focusgarden/support.html" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="focusgarden/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div>
+          </template>
+        </article>
+        <article class="app" data-key="bubble" data-category="ツール">
+          <a class="art" href="#app-bubble" tabindex="-1" aria-hidden="true"><img src="assets/bubble.png" width="128" height="59" alt="" loading="lazy"></a>
+          <div class="info">
+            <h3>消えるメモ帳</h3>
+            <p>「駐車場はB2の12番」など、今だけ覚えておきたいことを泡にメモ。時間が来たら自動で消えます。</p>
+            <div class="actions">
+              <a class="store" href="https://apps.apple.com/jp/app/id6848647202" target="_blank" rel="noopener noreferrer" aria-label="消えるメモ帳をApp Storeでダウンロード"><svg class="ic ic-download" viewBox="0 0 14 14" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M6 0h2v6h2V4h2v3h-2v2H8v2H6V9H4V7H2V4h2v2h2zM0 10h2v2h10v-2h2v4H0z" fill="currentColor"/></svg> App Store</a>
+              <a class="more" href="#app-bubble" aria-label="消えるメモ帳の詳細を見る" aria-haspopup="dialog">詳細を見る <svg class="ic ic-next" viewBox="0 0 12 11" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M5 0h2v2h2v2h2v3H9v2H7v2H5V9h1V7H0V4h6V2H5z" fill="currentColor"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <p>泡をひとつタップして書き込み、完了すると画面にふわり。見たいときはもう一度タップするだけ。買い物が済んだあとのメモを片づける手間が省けます。</p>
+            <ul><li>最初の設定では、メモを書き始めてから24時間で削除。</li><li>残す時間はメモごとに1分から7日まで調整できます。</li></ul>
+            <div class="more-links"><a class="out" href="kierumemo/" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="kierumemo/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div>
+          </template>
+        </article>
+        <article class="app" data-key="tabi" data-category="おでかけ">
+          <a class="art" href="#app-tabi" tabindex="-1" aria-hidden="true"><img src="assets/tabi.png" width="128" height="59" alt="" loading="lazy"></a>
+          <div class="info">
+            <h3>旅ガチャきっぷ</h3>
+            <p>出発駅を決めて、ガチャをひと回し。日本のどこかへ向かう旅のきっぷが出てきます。</p>
+            <div class="actions">
+              <a class="store" href="https://apps.apple.com/jp/app/id6846642468" target="_blank" rel="noopener noreferrer" aria-label="旅ガチャきっぷをApp Storeでダウンロード"><svg class="ic ic-download" viewBox="0 0 14 14" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M6 0h2v6h2V4h2v3h-2v2H8v2H6V9H4V7H2V4h2v2h2zM0 10h2v2h10v-2h2v4H0z" fill="currentColor"/></svg> App Store</a>
+              <a class="more" href="#app-tabi" aria-label="旅ガチャきっぷの詳細を見る" aria-haspopup="dialog">詳細を見る <svg class="ic ic-next" viewBox="0 0 12 11" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M5 0h2v2h2v2h2v3H9v2H7v2H5V9h1V7H0V4h6V2H5z" fill="currentColor"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <p>次の休み、どこに行こう。そんなときは最寄りの駅を選んで、カプセルを開けてみてください。初めて聞く町や、旅先で通り過ぎていた駅が、次のお出かけ先になるかもしれません。</p>
+            <ul><li>全国91駅から出発駅を選択。</li><li>47都道府県の610か所と、ひとつのシークレット。</li></ul>
+            <div class="more-links"><a class="out" href="tabigacha/" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="tabigacha/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div>
+          </template>
+        </article>
+        <article class="app" data-key="count" data-category="ツール">
+          <a class="art" href="#app-count" tabindex="-1" aria-hidden="true"><img src="assets/count.png" width="128" height="59" alt="" loading="lazy"></a>
+          <div class="info">
+            <h3>文字数カウントメモ</h3>
+            <p>書きながら文字数をその場で確認。レポートもSNSの投稿も、空白や改行を分けて数えられます。</p>
+            <div class="actions">
+              <a class="store" href="https://apps.apple.com/jp/app/id6759553193" target="_blank" rel="noopener noreferrer" aria-label="文字数カウントメモをApp Storeでダウンロード"><svg class="ic ic-download" viewBox="0 0 14 14" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M6 0h2v6h2V4h2v3h-2v2H8v2H6V9H4V7H2V4h2v2h2zM0 10h2v2h10v-2h2v4H0z" fill="currentColor"/></svg> App Store</a>
+              <a class="more" href="#app-count" aria-label="文字数カウントメモの詳細を見る" aria-haspopup="dialog">詳細を見る <svg class="ic ic-next" viewBox="0 0 12 11" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M5 0h2v2h2v2h2v3H9v2H7v2H5V9h1V7H0V4h6V2H5z" fill="currentColor"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <p>原稿を書きながら文字数を確認できるメモ帳です。提出先ごとに違う文字数の数え方も、設定を切り替えれば同じ文章のまま比べられます。</p>
+            <ul><li>空白や改行を含めるかどうか、4通りの数え方を選べます。</li><li>XやInstagramの文字数制限も画面上で確認できます。</li></ul>
+            <div class="more-links"><a class="out" href="characount-docs/support.html" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="characount-docs/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div>
+          </template>
+        </article>
+        <article class="app" data-key="geo" data-category="ゲーム">
+          <a class="art" href="#app-geo" tabindex="-1" aria-hidden="true"><img src="assets/geo.png" width="128" height="59" alt="" loading="lazy"></a>
+          <div class="info">
+            <h3>世界地理クイズ</h3>
+            <p>この国旗はどこの国？ 国旗や首都のクイズを解きながら、世界195か国を集めよう。</p>
+            <div class="actions">
+              <a class="store" href="https://apps.apple.com/jp/app/id6837316877" target="_blank" rel="noopener noreferrer" aria-label="世界地理クイズをApp Storeでダウンロード"><svg class="ic ic-download" viewBox="0 0 14 14" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M6 0h2v6h2V4h2v3h-2v2H8v2H6V9H4V7H2V4h2v2h2zM0 10h2v2h10v-2h2v4H0z" fill="currentColor"/></svg> App Store</a>
+              <a class="more" href="#app-geo" aria-label="世界地理クイズの詳細を見る" aria-haspopup="dialog">詳細を見る <svg class="ic ic-next" viewBox="0 0 12 11" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M5 0h2v2h2v2h2v3H9v2H7v2H5V9h1V7H0V4h6V2H5z" fill="currentColor"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <p>国旗、首都、世界の知識から好きなテーマを選んで挑戦。正解するたびに国のコレクションが増えるので、知らなかった国も少しずつ身近になります。</p>
+            <ul><li>地域や難易度、問題数を選んで学べます。</li><li>60秒のタイムアタックや、間違えた問題の復習にも対応。</li></ul>
+            <div class="more-links"><a class="out" href="WorldGeoQuiz/support.html" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="WorldGeoQuiz/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div>
+          </template>
+        </article>
+        <article class="app" data-key="chat" data-category="ツール">
+          <a class="art" href="#app-chat" tabindex="-1" aria-hidden="true"><img src="assets/chat.png" width="128" height="59" alt="" loading="lazy"></a>
+          <div class="info">
+            <h3>チャット風メモ帳</h3>
+            <p>自分にメッセージを送る感覚で、思いついたことをひとことずつ残せるメモ帳です。</p>
+            <div class="actions">
+              <a class="store" href="https://apps.apple.com/jp/app/id6759218269" target="_blank" rel="noopener noreferrer" aria-label="チャット風メモ帳をApp Storeでダウンロード"><svg class="ic ic-download" viewBox="0 0 14 14" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M6 0h2v6h2V4h2v3h-2v2H8v2H6V9H4V7H2V4h2v2h2zM0 10h2v2h10v-2h2v4H0z" fill="currentColor"/></svg> App Store</a>
+              <a class="more" href="#app-chat" aria-label="チャット風メモ帳の詳細を見る" aria-haspopup="dialog">詳細を見る <svg class="ic ic-next" viewBox="0 0 12 11" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M5 0h2v2h2v2h2v3H9v2H7v2H5V9h1V7H0V4h6V2H5z" fill="currentColor"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <p>考えがまとまるのを待たずに、思いついた順に書けるチャット形式のメモ帳です。短いひとことをいくつもつなげて、一日の記録にも使えます。</p>
+            <ul><li>メモには日付と時刻が自動で付きます。</li><li>ライトとダークの画面を切り替えられます。</li></ul>
+            <div class="more-links"><a class="out" href="simplememo-support/support.html" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="simplememo-support/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div>
+          </template>
+        </article>
+        <article class="app" data-key="puzzle" data-category="ゲーム">
+          <a class="art" href="#app-puzzle" tabindex="-1" aria-hidden="true"><img src="assets/puzzle.png" width="128" height="59" alt="" loading="lazy"></a>
+          <div class="info">
+            <h3>3×3 数字パズル</h3>
+            <p>同じ数字をスワイプで重ねて、めざせ512。たった9マスで次の一手に悩むパズルです。</p>
+            <div class="actions">
+              <a class="store" href="https://apps.apple.com/jp/app/id6759491848" target="_blank" rel="noopener noreferrer" aria-label="3×3 数字パズルをApp Storeでダウンロード"><svg class="ic ic-download" viewBox="0 0 14 14" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M6 0h2v6h2V4h2v3h-2v2H8v2H6V9H4V7H2V4h2v2h2zM0 10h2v2h10v-2h2v4H0z" fill="currentColor"/></svg> App Store</a>
+              <a class="more" href="#app-puzzle" aria-label="3×3 数字パズルの詳細を見る" aria-haspopup="dialog">詳細を見る <svg class="ic ic-next" viewBox="0 0 12 11" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M5 0h2v2h2v2h2v3H9v2H7v2H5V9h1V7H0V4h6V2H5z" fill="currentColor"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <p>2と2がくっつけば4、4と4で8。大きな数字をつくりながら、次のタイルが入る場所をどう残すかがポイントです。</p>
+            <ul><li>片手でも遊びやすい、縦横3マスの盤面。</li><li>512を目指しながら、自己ベストに挑戦。</li></ul>
+            <div class="more-links"><a class="out" href="puzzle3x3-support/support.html" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="puzzle3x3-support/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div>
+          </template>
+        </article>
+        <article class="app" data-key="mine" data-category="ゲーム">
+          <a class="art" href="#app-mine" tabindex="-1" aria-hidden="true"><img src="assets/mine.png" width="128" height="59" alt="" loading="lazy"></a>
+          <div class="info">
+            <h3>マインスイーパー</h3>
+            <p>数字を頼りに地雷の位置を推理。旗を立てながら、安全なマスをすべて開こう。</p>
+            <div class="actions">
+              <a class="store" href="https://apps.apple.com/jp/app/id6759192350" target="_blank" rel="noopener noreferrer" aria-label="マインスイーパーをApp Storeでダウンロード"><svg class="ic ic-download" viewBox="0 0 14 14" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M6 0h2v6h2V4h2v3h-2v2H8v2H6V9H4V7H2V4h2v2h2zM0 10h2v2h10v-2h2v4H0z" fill="currentColor"/></svg> App Store</a>
+              <a class="more" href="#app-mine" aria-label="マインスイーパーの詳細を見る" aria-haspopup="dialog">詳細を見る <svg class="ic ic-next" viewBox="0 0 12 11" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M5 0h2v2h2v2h2v3H9v2H7v2H5V9h1V7H0V4h6V2H5z" fill="currentColor"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <p>開いたマスの数字は、まわりに埋まっている地雷の数。手がかりをつなげて、ここだけは安全、という一マスを探す定番のパズルゲームです。</p>
+            <ul><li>初級・中級・上級の3つの難易度。</li><li>マスを開く操作や旗を立てる操作に合わせて、触覚でお知らせ。</li></ul>
+            <div class="more-links"><a class="out" href="minesweeper-support/" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="minesweeper-support/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div>
+          </template>
+        </article>
+        <article class="app" data-key="tap" data-category="ゲーム">
+          <a class="art" href="#app-tap" tabindex="-1" aria-hidden="true"><img src="assets/tap.png" width="128" height="59" alt="" loading="lazy"></a>
+          <div class="info">
+            <h3>連打測定</h3>
+            <p>5秒間で何回タップできる？ 連打の速さを測って、自己ベストに挑戦しよう。</p>
+            <div class="actions">
+              <a class="store" href="https://apps.apple.com/jp/app/id6759097388" target="_blank" rel="noopener noreferrer" aria-label="連打測定をApp Storeでダウンロード"><svg class="ic ic-download" viewBox="0 0 14 14" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M6 0h2v6h2V4h2v3h-2v2H8v2H6V9H4V7H2V4h2v2h2zM0 10h2v2h10v-2h2v4H0z" fill="currentColor"/></svg> App Store</a>
+              <a class="more" href="#app-tap" aria-label="連打測定の詳細を見る" aria-haspopup="dialog">詳細を見る <svg class="ic ic-next" viewBox="0 0 12 11" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M5 0h2v2h2v2h2v3H9v2H7v2H5V9h1V7H0V4h6V2H5z" fill="currentColor"/></svg></a>
+            </div>
+          </div>
+          <template>
+            <p>時間を選んでタップを始めれば、指の速さをすぐに測れます。短い時間に集中して記録を狙ったり、長めに設定して最後までペースを保ったりしてみてください。</p>
+            <ul><li>5秒・10秒・30秒から計測時間を選択。</li><li>過去の記録を見ながら、連打の上達を確認できます。</li></ul>
+            <div class="more-links"><a class="out" href="5tapcounter-support/support.html" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="5tapcounter-support/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div>
+          </template>
+        </article>
+      </div>
+      <div class="browse"><a href="https://apps.apple.com/jp/developer/yuma-maeda/id1876808088" class="out" target="_blank" rel="noopener noreferrer">App Storeで全作品を見る <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div>
+    </section>
+
+    <section id="about" aria-labelledby="about-heading">
+      <div class="wrap bio">
+        <div>
+          <h2 id="about-heading"><svg class="lettering" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 11" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M2 0h6v1H2ZM11 0h3v1H11ZM1 1h8v1H1ZM11 1h3v1H11ZM39 1h3v1H39ZM0 2h4v1H0ZM6 2h4v1H6ZM11 2h3v1H11ZM39 2h3v1H39ZM0 3h3v1H0ZM7 3h3v1H7ZM11 3h3v1H11ZM15 3h3v1H15ZM21 3h6v1H21ZM29 3h3v1H29ZM34 3h3v1H34ZM38 3h6v1H38ZM0 4h3v1H0ZM7 4h3v1H7ZM11 4h8v1H11ZM20 4h8v1H20ZM29 4h3v1H29ZM34 4h3v1H34ZM38 4h6v1H38ZM0 5h10v1H0ZM11 5h3v1H11ZM16 5h3v1H16ZM20 5h3v1H20ZM25 5h3v1H25ZM29 5h3v1H29ZM34 5h3v1H34ZM39 5h3v1H39ZM0 6h10v1H0ZM11 6h3v1H11ZM16 6h3v1H16ZM20 6h3v1H20ZM25 6h3v1H25ZM29 6h3v1H29ZM34 6h3v1H34ZM39 6h3v1H39ZM0 7h3v1H0ZM7 7h3v1H7ZM11 7h3v1H11ZM16 7h3v1H16ZM20 7h3v1H20ZM25 7h3v1H25ZM29 7h3v1H29ZM34 7h3v1H34ZM39 7h3v1H39ZM0 8h3v1H0ZM7 8h3v1H7ZM11 8h3v1H11ZM16 8h3v1H16ZM20 8h3v1H20ZM25 8h3v1H25ZM29 8h3v1H29ZM34 8h3v1H34ZM39 8h3v1H39ZM0 9h3v1H0ZM7 9h3v1H7ZM11 9h8v1H11ZM20 9h8v1H20ZM29 9h8v1H29ZM39 9h5v1H39ZM0 10h3v1H0ZM7 10h3v1H7ZM11 10h2v1H11ZM14 10h4v1H14ZM21 10h6v1H21ZM30 10h4v1H30ZM35 10h2v1H35ZM40 10h4v1H40Z"/></svg><span>プロフィール</span></h2>
+          <h3>Yuma Maeda<span>iOSアプリ開発者</span></h3>
+          <p>レポートの文字数を数えたい。いつもの散歩道で、見過ごしていた色を集めてみたい。</p>
+          <p>そんな日常の小さな思いつきを、iPhoneやiPadで使えるアプリにしています。企画から画面のデザイン、Swift・SwiftUIでの開発、公開後の改善まで、ひとりで手がけています。</p>
+          <a href="https://github.com/natto-n" class="out" target="_blank" rel="noopener noreferrer">GitHub <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a>
+        </div>
+        <div class="desk"><img alt="夕暮れの机に置かれたパソコンと、隣でくつろぐ猫のドット絵" width="128" height="59" src="assets/studio.png" loading="lazy"></div>
+      </div>
+    </section>
+    <section id="contact" class="wrap contact" aria-labelledby="contact-heading">
+      <div>
+        <h2 id="contact-heading"><svg class="lettering" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 58 11" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path fill="currentColor" d="M2 0h6v1H2ZM1 1h8v1H1ZM29 1h3v1H29ZM53 1h3v1H53ZM0 2h3v1H0ZM7 2h2v1H7ZM29 2h3v1H29ZM53 2h3v1H53ZM0 3h3v1H0ZM11 3h6v1H11ZM19 3h2v1H19ZM22 3h4v1H22ZM28 3h6v1H28ZM36 3h6v1H36ZM45 3h5v1H45ZM52 3h6v1H52ZM0 4h3v1H0ZM10 4h8v1H10ZM19 4h8v1H19ZM28 4h6v1H28ZM36 4h7v1H36ZM44 4h7v1H44ZM52 4h6v1H52ZM0 5h3v1H0ZM10 5h3v1H10ZM15 5h3v1H15ZM19 5h3v1H19ZM24 5h3v1H24ZM29 5h3v1H29ZM40 5h3v1H40ZM44 5h3v1H44ZM49 5h2v1H49ZM53 5h3v1H53ZM0 6h3v1H0ZM10 6h3v1H10ZM15 6h3v1H15ZM19 6h3v1H19ZM24 6h3v1H24ZM29 6h3v1H29ZM36 6h7v1H36ZM44 6h3v1H44ZM53 6h3v1H53ZM0 7h3v1H0ZM10 7h3v1H10ZM15 7h3v1H15ZM19 7h3v1H19ZM24 7h3v1H24ZM29 7h3v1H29ZM35 7h3v1H35ZM40 7h3v1H40ZM44 7h3v1H44ZM53 7h3v1H53ZM0 8h3v1H0ZM7 8h2v1H7ZM10 8h3v1H10ZM15 8h3v1H15ZM19 8h3v1H19ZM24 8h3v1H24ZM29 8h3v1H29ZM35 8h3v1H35ZM40 8h3v1H40ZM44 8h3v1H44ZM49 8h2v1H49ZM53 8h3v1H53ZM1 9h8v1H1ZM10 9h8v1H10ZM19 9h3v1H19ZM24 9h3v1H24ZM29 9h5v1H29ZM35 9h8v1H35ZM44 9h7v1H44ZM53 9h5v1H53ZM2 10h6v1H2ZM11 10h6v1H11ZM19 10h3v1H19ZM24 10h3v1H24ZM30 10h4v1H30ZM36 10h4v1H36ZM41 10h2v1H41ZM45 10h5v1H45ZM54 10h4v1H54Z"/></svg><span>お問い合わせ</span></h2>
+        <p>アプリのご感想、不具合のご報告、制作のご相談はこちらへ。<br>不具合の際は、アプリ名とお使いの機種をお知らせください。</p>
+      </div>
+      <div class="mailto">
+        <a href="mailto:natto.appstudio@gmail.com" class="address"><svg class="ic ic-mail" viewBox="0 0 18 14" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path fill-rule="evenodd" d="M0 0h18v14H0zM2 2v10h14V2zm0 0h2v2h2v2h2v1h2V6h2V4h2V2h2v3h-2v2h-2v1h-2v1H8V8H6V7H4V5H2z" fill="currentColor"/></svg>natto.appstudio@gmail.com</a>
+        <button type="button" class="icon-button" id="copy" aria-label="メールアドレスをコピー" title="メールアドレスをコピー"><svg class="ic ic-copy" viewBox="0 0 16 16" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path fill-rule="evenodd" d="M0 0h12v3h-2V2H2v8h1v2H0zm4 4h12v12H4zm2 2v8h8V6z" fill="currentColor"/></svg></button>
+        <span id="copied" role="status"></span>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap end">
+      <span><img src="assets/natto.svg" width="26" height="29" alt=""> © 2026 Natto Apps</span>
+      <a class="help" href="#support">サポート・プライバシーポリシー</a>
+      <a class="up" href="#top">ページ上部へ <svg class="ic ic-up" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M5 0h2v2h2v2h2v2H9v-1H7v7H5V5H3v1H1V4h2V2h2z" fill="currentColor"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="detail" aria-labelledby="dialogTitle">
+    <button id="dismiss" type="button" class="icon-button" aria-label="閉じる" autofocus><svg class="ic ic-cross" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M0 0h3v2h2v2h2V2h2V0h3v3h-2v2H8v2h2v2h2v3H9v-2H7V8H5v2H3v2H0V9h2V7h2V5H2V3H0Z" fill="currentColor"/></svg></button>
+    <div id="inside"></div>
+  </dialog>
+  <template id="supportIndex">
+    <div class="directory"><h2 id="dialogTitle">アプリ別サポート</h2>
+      <p>使い方・お問い合わせ先とプライバシーポリシー</p>
+      <ul>
+        <li><b>いろさんぽ</b><div><a class="out" href="IroSanpo/support.html" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="IroSanpo/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div></li>
+        <li><b>SleepTrain</b><div><a class="out" href="SleepTrain/support.html" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="SleepTrain/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div></li>
+        <li><b>Focus Garden</b><div><a class="out" href="focusgarden/support.html" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="focusgarden/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div></li>
+        <li><b>消えるメモ帳</b><div><a class="out" href="kierumemo/" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="kierumemo/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div></li>
+        <li><b>旅ガチャきっぷ</b><div><a class="out" href="tabigacha/" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="tabigacha/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div></li>
+        <li><b>文字数カウントメモ</b><div><a class="out" href="characount-docs/support.html" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="characount-docs/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div></li>
+        <li><b>世界地理クイズ</b><div><a class="out" href="WorldGeoQuiz/support.html" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="WorldGeoQuiz/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div></li>
+        <li><b>チャット風メモ帳</b><div><a class="out" href="simplememo-support/support.html" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="simplememo-support/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div></li>
+        <li><b>3×3 数字パズル</b><div><a class="out" href="puzzle3x3-support/support.html" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="puzzle3x3-support/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div></li>
+        <li><b>マインスイーパー</b><div><a class="out" href="minesweeper-support/" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="minesweeper-support/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div></li>
+        <li><b>連打測定</b><div><a class="out" href="5tapcounter-support/support.html" target="_blank" rel="noopener noreferrer">サポート <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a><a class="out" href="5tapcounter-support/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー <svg class="ic ic-external" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M3 0h9v9h-2V4H8v2H6v2H4v2H2v2H0V9h2V7h2V5h2V3h2V2H3z" fill="currentColor"/></svg></a></div></li>
+      </ul>
+    </div>
+  </template>
+</body>
+</html>
