@@ -1,4 +1,4 @@
-@font-face{font-family:Dot;src:url(dot.woff) format("woff");font-display:swap;font-weight:400 900}
+@font-face{font-family:Dot;src:url(dot.woff?v=2) format("woff");font-display:swap;font-weight:400 900}
 :root{
   --paper:#fffdf3;--block:#fffefa;--ink:#172b47;--muted:#445366;
   --base:#172b47;--line:#182e48;--gold:#ffcf46;--shadow:#142d46;--soft:#e2edf1;
@@ -116,7 +116,7 @@ footer{border-top:2px solid var(--line)}
 .up,.help{font-size:14px}
 .up svg{width:14px;height:14px}
 body:has(dialog[open]){overflow:hidden}
-dialog{padding:0;max-width:min(92vw,530px);max-height:88vh;max-height:88dvh;overflow:auto;overscroll-behavior:contain;color:var(--ink)}
+dialog{padding:0;width:min(92vw,530px);max-width:92vw;max-height:88vh;max-height:88dvh;overflow:auto;overscroll-behavior:contain;color:var(--ink)}
 dialog::backdrop{background:#071734a8}
 #dismiss{position:sticky;background:var(--paper);color:var(--ink);border:2px solid var(--line);top:12px;right:12px;align-self:flex-start;margin-left:-57px;order:2;width:44px;height:44px;border-radius:5px;box-shadow:0 2px var(--shadow);z-index:2}
 #dismiss svg{width:15px;height:15px}
@@ -130,7 +130,7 @@ dialog img{border-bottom:var(--edge) solid var(--line)}
 .more-links{flex-wrap:wrap;justify-content:center;margin-top:20px;gap:12px 19px}
 .more-links .out,.directory .out{font-size:13px}
 .directory h2{font-size:22px;margin:6px 34px 12px 0}
-.directory p{font-size:14px}
+.directory p{font-size:14px;line-break:strict;text-wrap:pretty}
 .directory ul{padding:0;list-style:none;margin-top:22px}
 .directory li{border-top:1px solid var(--hair);padding:14px 0 10px}
 .directory li div{flex-wrap:wrap;gap:2px 20px}
@@ -189,7 +189,7 @@ dialog img{border-bottom:var(--edge) solid var(--line)}
   nav a{display:flex;padding:14px 8px}
   nav a+a{border-top:1px solid var(--hair)}
   .js nav:not(.open),html:not(.js) nav{display:none}
-  .mast{height:clamp(422px,110vw,532px)}
+  .mast{height:clamp(422px,111vw,532px)}
   .stage{align-items:flex-start;justify-content:center;text-align:center}
   .intro{margin:clamp(45px,11vw,65px) 0 0}
   h1{width:min(78vw,394px);margin-inline:auto}
@@ -236,6 +236,7 @@ dialog img{border-bottom:var(--edge) solid var(--line)}
   .address .ic{width:17px}
   .mailto{gap:5px}
   .actions a{font-size:14px}
+  .address{font-size:clamp(13px,4.25vw,15px)}
   .more-links,.directory li div{gap:4px 9px}
   .modal-body,.directory{padding-inline:16px}
   .modal-body h2{font-size:21px}

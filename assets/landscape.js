@@ -53,8 +53,9 @@
     for(let i=0;i<5;i++)box(0,Math.round(shore*[0,.28,.55,.77,.91][i]),W,H,p.sky[i]);
     if(night){
       for(let i=0;i<W*.42;i++)dot(random(W),random(shore-12),['#cdbbed','#98ccff','#fff5b0'][random(3)]);
-      oval(xAt(.635),20,10,10,'#ffe092');oval(xAt(.635)-1,19,9,9,'#fff6bb');
-      oval(xAt(.635)-5,15,8,8,p.sky[0]);
+      const mx=xAt(small?.19:.635),my=small?Math.round(shore*.65):20;
+      oval(mx,my,10,10,'#ffe092');oval(mx-1,my-1,9,9,'#fff6bb');
+      oval(mx-5,my-5,8,8,small?p.sky[2]:p.sky[0]);
     }
   }
   // Three planes of hand-stepped clouds, all behind the hills.
@@ -90,7 +91,7 @@
   function clouds(t) {
     let drift=Math.round(3*Math.sin(t*.058));
     if(small){
-      cloud(-23+drift,Math.round(shore*.62),.77,1);
+      cloud(-23+drift,Math.round(shore*(night?.8:.62)),.77,1);
       cloud(W-72+drift,shore-14,1.04,0);
       cloud(W-35-drift,15,.62,2);
     }else{
@@ -152,7 +153,7 @@
     }
     row(xAt(.45),shore+1,xAt(.55),p.pale[3]);
     if(!small)lighthouse(xAt(.445),shore+4);
-    const sx=xAt(small?.1:.22),sy=shore+7;
+    const sx=xAt(small?.1:.32),sy=shore+10;
     for(let a=0;a<8;a++)row(sx-Math.floor(a/2),sy-8+a,Math.floor(a/2)+1,night?p.cloud[0]:'#fffef3');
     for(let a=0;a<5;a++)row(sx+2,sy-5+a,Math.floor(a*.6)+1,night?p.window[1]:'#ff9155');
     row(sx-5,sy,11,p.pole[0]);row(sx-4,sy+1,9,p.pole[0]);row(sx-3,sy+3,5,s[5]);
@@ -315,7 +316,7 @@
       for(let i=0;i<3;i++){
         let phase=(Math.floor(time*2)+i)%5,dx=Math.round(4*Math.sin(.22*time));
         let bird=phase===1?['.......','##...##','..###..']:phase===3?['.......','..###..','##...##']:['#.....#','.##.##.','...#...'];
-        stamp(xAt(small?.7:.555)+[0,16,25][i]+dx,Math.round(shore*(small?.62:.34))+[2,-6,6][i],bird,{'#':p.ink});
+        stamp(xAt(small?.75:.555)+[0,16,25][i]+dx,Math.round(shore*(small?.69:.34))+[2,-6,6][i],bird,{'#':p.ink});
       }
     }else{
       seed=52;
