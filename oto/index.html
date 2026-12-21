@@ -3,64 +3,74 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
+  <title>サポート | oto. – Natto Apps</title>
   <meta name="referrer" content="no-referrer">
   <meta name="description" content="5秒の音日記「oto.」の録音、再生、動画の共有、マイクの設定やデータの削除について。開発者に直接メールでお問い合わせいただけます。">
-  <title>oto. ｜ 使い方とサポート / Help &amp; Support</title>
-  <style>
-    :root{--bg:#fdfbf5;--ink:#1b1c21;--sub:#55595f;--link:#235d9e;--rule:#d6dee4;--accent:#fa4826;--mark:#ffe590}
-    *{box-sizing:border-box}
-    body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.85 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;overflow-wrap:anywhere}
-    main{max-width:46rem;margin:auto;padding:0 1.35rem 2rem}
-    a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.22em}
-    a:focus-visible{outline:3px solid var(--link);outline-offset:4px}
-    #en,#en:target~#ja{display:none}#en:target{display:block}
-    header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-    header{padding:1.6rem 0 1.2rem;border-bottom:1px solid var(--rule)}
-    .logo{font:900 2.8rem/1 ui-rounded,"Arial Rounded MT Bold",system-ui,sans-serif;letter-spacing:-.08em}
-    .logo span{color:var(--accent);margin-left:.02em}
-    header a{font-weight:600;padding:.45rem .8rem;border:1px solid var(--rule);border-radius:2rem;text-decoration:none}
-    h1,h2{line-height:1.45;letter-spacing:-.025em;text-wrap:balance}
-    h1{margin:1.85rem 0 .5rem;font-size:clamp(1.42rem,6.3vw,2.2rem)}
-    h1 span{background:linear-gradient(transparent 74%,var(--mark) 74% 94%,transparent 94%)}
-    .date,footer{font-size:.88rem;color:var(--sub)}
-    .intro{font-size:1.08rem;font-weight:600;margin:1.4rem 0}
-    section{border-top:1px solid var(--rule);padding:1.4rem 0}
-    h2{font-size:1.17rem;margin:0 0 .7rem}
-    p{margin:0}p+p{margin-top:.8rem}
-    footer{padding-top:1.2rem;border-top:1px solid var(--rule)}
-    @media(prefers-color-scheme:dark){:root{--bg:#16171a;--ink:#faf8f0;--sub:#c4c5cc;--link:#99c9ff;--rule:#383a40;--mark:#755723;--accent:#ff7352}}
-  
-    .action{display:inline-block;padding:.65em 1.2em;color:var(--bg);background:var(--ink);font-weight:650;text-decoration:none;border-radius:2em}
-    h3{font-size:1.03rem;line-height:1.55;margin:1.25rem 0 .35rem}
-    .tag{display:inline-block;width:.75em;height:.75em;border-radius:50%;background:var(--accent);margin-right:.45em}
-    .intro{font-weight:500}
-    .address{font-size:.95rem}
-    article{scroll-margin-top:1rem}
-  </style>
+  <link rel="canonical" href="https://natto-n.github.io/oto/">
+  <meta name="theme-color" content="#f6f8f5">
+  <link rel="icon" href="/loft/natto.svg" type="image/svg+xml">
+  <link rel="preload" href="/loft/dm-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/loft/site.css">
+  <link rel="stylesheet" href="/loft/docs/help.css">
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("natto-color")==="night")document.documentElement.dataset.theme="night"}catch{}</script>
+  <script defer src="/loft/docs/help.js"></script>
 </head>
-<body>
-<main>
-  <article id="en" lang="en" aria-labelledby="title-en">
-    <header><div class="logo">oto<span>.</span></div><a href="#ja" lang="ja" hreflang="ja">日本語</a></header>
-    <h1 id="title-en"><span>Help &amp; Support</span></h1>
-    <p class="intro">oto. is an iPhone sound diary. Capture up to five seconds at a time, with no account needed.</p>
-    <section>
+<body id="top" class="doc support" data-title-en="Support | oto. – Natto Apps">
+  <a href="#main" class="skip" data-ja="本文へ移動" data-en="Skip to content">本文へ移動</a>
+  <header>
+    <div class="wrap head">
+      <a class="identity" href="/" aria-label="Natto Apps ホーム"><img src="/loft/natto.svg" alt="" width="43" height="43">Natto Apps</a>
+      <nav aria-label="メイン" id="menu">
+        <a href="/#apps"><span data-ja="アプリ一覧" data-en="Apps">アプリ一覧</span></a>
+        <a href="/#about"><span data-ja="プロフィール" data-en="About">プロフィール</span></a>
+        <a href="/#contact"><svg class="ic ic-mail" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 6.4 12 13l8.6-6.6M4.8 5h14.4A1.8 1.8 0 0 1 21 6.8v10.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.2V6.8A1.8 1.8 0 0 1 4.8 5Z"></path></svg><span data-ja="お問い合わせ" data-en="Contact">お問い合わせ</span></a>
+      </nav>
+      <div class="settings">
+        <button type="button" class="icon-button" id="theme" aria-label="夜の景色に切り替える"><svg class="ic ic-moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.6 14.7A9 9 0 0 1 9.3 3.4a9.1 9.1 0 1 0 11.3 11.3Z"></path></svg><svg class="ic ic-sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M19 5l-1.4 1.4M5 19l1.4-1.4M19 19l-1.4-1.4"></path></svg></button>
+        <button type="button" class="icon-button" id="menuToggle" aria-expanded="false" aria-controls="menu" aria-label="メニューを開く"><svg class="ic ic-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"></path></svg><svg class="ic ic-cross" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5.2 5.2 13.6 13.6m0-13.6L5.2 18.8"></path></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+  <div class="locale" lang="en" id="en">
+    <div class="hero-help">
+      <div class="wrap doc-hero">
+        <div class="heading">
+          <p class="byline">oto.</p>
+          <h1 id="title-en">Support</h1>
+          
+          <a class="contact-button" href="#en-contact"><svg class="ic ic-mail" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 6.4 12 13l8.6-6.6M4.8 5h14.4A1.8 1.8 0 0 1 21 6.8v10.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.2V6.8A1.8 1.8 0 0 1 4.8 5Z"></path></svg>Contact support</a>
+        </div>
+        <img class="object" src="/loft/docs/oto.webp" width="672" height="420" alt="" fetchpriority="high">
+      </div>
+      <div class="wrap doc-switch">
+        <div class="links" role="navigation" aria-label="Related pages"><a href="index.html#en" aria-current="page">Support</a><a href="privacy.html#en">Privacy Policy</a></div><a class="langs" lang="ja" hreflang="ja" href="#ja"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c5 4 5 14 0 18C7 17 7 7 12 3Z"></path></svg>日本語</a>
+      </div>
+    </div>
+    <div class="wrap doc-content" id="body-en">
+      <aside class="directory-help" aria-label="On this page">
+        <details open>
+          <summary>On this page</summary>
+          <ul><li class=""><a href="#en-section-1">Record and listen</a></li><li class=""><a href="#en-section-2">Change a sticker or cassette</a></li><li class=""><a href="#en-section-3">Share sounds as a video</a></li><li class=""><a href="#en-section-4">Common questions</a></li><li class=""><a href="#en-contact">Contact</a></li></ul>
+        </details>
+      </aside>
+      <article class="reading"><p class="detail-intro">oto. is an iPhone sound diary. Capture up to five seconds at a time, with no account needed.</p>
+    <section id="en-section-1">
       <h2><span class="tag" aria-hidden="true"></span>Record and listen</h2>
       <p>Tap the red button on the home screen. Allow microphone access the first time. Recording stops after five seconds and saves automatically with a time and a sticker. To stop early, tap the button again after the first second.</p>
       <p>Tap a recording to play or pause it. Choose “Play today” to hear your day in order. Use the album or calendar to find earlier recordings.</p>
     </section>
-    <section>
+    <section id="en-section-2">
       <h2>Change a sticker or cassette</h2>
       <p>Touch and hold a recording, then choose “Change sticker.” You can use a photo of your own. Open the three-dot menu on the home screen to change the cassette color or label.</p>
     </section>
-    <section>
+    <section id="en-section-3">
       <h2>Share sounds as a video</h2>
       <p>Open a day with recordings and tap the share button. All sounds for that day are selected at first. Tap the stickers to change the selection and tap the preview to listen. To start with just one sound, touch and hold that recording and choose “Share this sound.”</p>
       <p>Tap “Share video” or “LINE &amp; more” and choose an app. If the app is missing, use the three-dot menu to save the video to Photos and select it in the other app. The menu also lets you share audio alone.</p>
       <p>Videos include the selected audio. You can hide the date and time. Your photo stickers and custom labels stay out of the video. Image cards are silent.</p>
     </section>
-    <section>
+    <section id="en-section-4">
       <h2>Common questions</h2>
       <h3>Why can’t I record?</h3>
       <p>In iPhone Settings, go to Privacy &amp; Security, then Microphone, and enable oto. If a recording fails to save, check your available device storage and tap “Try saving again” on the recording screen.</p>
@@ -69,34 +79,62 @@
       <h3>How do I delete or keep recordings when switching phones?</h3>
       <p>Touch and hold a recording, choose Delete and confirm. Your diary is stored on your device. There is no built-in cloud sync or recovery. Before switching phones or deleting the app, use “Share audio only” to save important recordings to Files or another location.</p>
     </section>
-    <section>
+    <section id="en-contact" class="reach">
       <h2>Contact</h2>
-      <p>For questions, bug reports and feature requests, contact the developer, Yuma Maeda. Your iPhone model, iOS version, app version and steps to reproduce the issue are helpful. There is no need to send photos or recordings.</p>
-      <p><a class="action" href="mailto:natto.appstudio@gmail.com?subject=oto.%20Support">Email support</a></p>
-      <p class="address">natto.appstudio@gmail.com</p>
+      <p>For questions, bug reports and feature requests, contact the developer, Yuma. Your iPhone model, iOS version, app version and steps to reproduce the issue are helpful. There is no need to send photos or recordings.</p>
+      <p><a class="cta" href="mailto:natto.appstudio@gmail.com?subject=oto.%20Support">Email support</a></p>
+      <p class="detail-address">natto.appstudio@gmail.com</p>
     </section>
-    <footer><a href="https://natto-n.github.io/oto/privacy.html#en">Privacy Policy</a><span>© 2026 Yuma Maeda</span></footer>
+    
   </article>
-  <article id="ja" lang="ja" aria-labelledby="title-ja">
-    <header><div class="logo">oto<span>.</span></div><a href="#en" lang="en" hreflang="en">English</a></header>
-    <h1 id="title-ja"><span>使い方とサポート</span></h1>
-    <p class="intro">「oto. - 5秒の音日記」は、今聞こえている音を最長5秒ずつ残せるiPhoneアプリです。アカウントを作らずに使えます。</p>
-    <section>
+    </div>
+    <footer>
+      <div class="wrap end">
+        <a class="sign" href="/"><img src="/loft/natto.svg" alt="" width="29" height="29">© 2026 Yuma</a>
+        <a class="related" href="privacy.html#en">Privacy Policy</a>
+        <a class="up" href="#en">Back to top <svg class="ic ic-up" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V4M5.5 10.5 12 4l6.5 6.5"></path></svg></a>
+      </div>
+    </footer>
+  </div>
+  <div class="locale" lang="ja" id="ja">
+    <div class="hero-help">
+      <div class="wrap doc-hero">
+        <div class="heading">
+          <p class="byline">oto.</p>
+          <h1 id="title-ja">サポート</h1>
+          
+          <a class="contact-button" href="#contact"><svg class="ic ic-mail" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 6.4 12 13l8.6-6.6M4.8 5h14.4A1.8 1.8 0 0 1 21 6.8v10.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.2V6.8A1.8 1.8 0 0 1 4.8 5Z"></path></svg>お問い合わせ</a>
+        </div>
+        <img class="object" src="/loft/docs/oto.webp" width="672" height="420" alt="" fetchpriority="high">
+      </div>
+      <div class="wrap doc-switch">
+        <div class="links" role="navigation" aria-label="関連ページ"><a href="index.html" aria-current="page">サポート</a><a href="privacy.html">プライバシーポリシー</a></div><a class="langs" lang="en" hreflang="en" href="#en"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c5 4 5 14 0 18C7 17 7 7 12 3Z"></path></svg>English</a>
+      </div>
+    </div>
+    <div class="wrap doc-content" id="body-ja">
+      <aside class="directory-help" aria-label="このページの内容">
+        <details open>
+          <summary>このページの内容</summary>
+          <ul><li class=""><a href="#section-1">録音して、聴き返す</a></li><li class=""><a href="#section-2">シールやカセットを変える</a></li><li class=""><a href="#section-3">音を動画にして送る</a></li><li class=""><a href="#section-4">よくある質問</a></li><li class=""><a href="#contact">お問い合わせ</a></li></ul>
+        </details>
+      </aside>
+      <article class="reading"><p class="detail-intro">「oto. - 5秒の音日記」は、今聞こえている音を最長5秒ずつ残せるiPhoneアプリです。アカウントを作らずに使えます。</p>
+    <section id="section-1">
       <h2><span class="tag" aria-hidden="true"></span>録音して、聴き返す</h2>
       <p>ホーム画面の赤いボタンをタップします。初回はマイクの使用を許可してください。5秒で録音が止まり、時刻とシールが付いて自動で保存されます。1秒以上経ったら、同じボタンでも止められます。</p>
       <p>録音をタップすると再生し、もう一度タップすると一時停止します。「今日を聴く」でその日の音を順番に再生できます。過去の日記は「アルバム」やカレンダーから開けます。</p>
     </section>
-    <section>
+    <section id="section-2">
       <h2>シールやカセットを変える</h2>
       <p>録音を長押しして「シールを変える」を選びます。自分の写真もシールにできます。カセットの色やラベルは、ホーム右上の「…」から「着せ替え」を開いて変更できます。</p>
     </section>
-    <section>
+    <section id="section-3">
       <h2>音を動画にして送る</h2>
       <p>録音のある日の右上にある共有ボタンをタップします。最初はその日のすべての音が選択されています。下のシールで送る音を選び、プレビューをタップして内容を確かめてください。1件だけ送る場合は、その録音を長押しして「この音をシェア」を選べます。</p>
       <p>「動画を共有」または「LINE など」をタップし、共有先を選びます。送りたいアプリが表示されないときは「…」から「動画を写真に保存」を選び、送り先のアプリで動画を開いてください。「…」から音声だけを共有することもできます。</p>
       <p>動画には実際の録音が入ります。日付と時刻は非表示にできます。写真シールと自作ラベルは動画に含まれません。静止画のシェアカードには音声が入りません。</p>
     </section>
-    <section>
+    <section id="section-4">
       <h2>よくある質問</h2>
       <h3>録音できないときは？</h3>
       <p>iPhoneの「設定」→「プライバシーとセキュリティ」→「マイク」で、oto. の使用を許可してください。保存に失敗したときは、端末の空き容量を確認し、録音画面で「保存を再試行」をタップしてください。</p>
@@ -105,14 +143,23 @@
       <h3>録音の削除や機種変更は？</h3>
       <p>削除したい録音を長押しし、「削除」を選んで確認します。日記は端末に保存され、アプリ独自のクラウド同期や復元機能はありません。機種変更やアプリの削除の前に、大切な音は共有画面の「音声だけを共有」からファイルなどに保存してください。</p>
     </section>
-    <section>
+    <section id="contact" class="reach">
       <h2>お問い合わせ</h2>
-      <p>不具合やご要望は開発者のYuma Maedaまでお知らせください。お使いのiPhoneの機種、iOSとアプリのバージョン、発生したときの操作が分かると調査に役立ちます。録音や写真を送る必要はありません。</p>
-      <p><a class="action" href="mailto:natto.appstudio@gmail.com?subject=oto.%20Support">メールで問い合わせる</a></p>
-      <p class="address">natto.appstudio@gmail.com</p>
+      <p>不具合やご要望は開発者のYumaまでお知らせください。お使いのiPhoneの機種、iOSとアプリのバージョン、発生したときの操作が分かると調査に役立ちます。録音や写真を送る必要はありません。</p>
+      <p><a class="cta" href="mailto:natto.appstudio@gmail.com?subject=oto.%20Support">メールで問い合わせる</a></p>
+      <p class="detail-address">natto.appstudio@gmail.com</p>
     </section>
-    <footer><a href="https://natto-n.github.io/oto/privacy.html">プライバシーポリシー</a><span>© 2026 Yuma Maeda</span></footer>
+    
   </article>
-</main>
+    </div>
+    <footer>
+      <div class="wrap end">
+        <a class="sign" href="/"><img src="/loft/natto.svg" alt="" width="29" height="29">© 2026 Yuma</a>
+        <a class="related" href="privacy.html">プライバシーポリシー</a>
+        <a class="up" href="#ja">ページ上部へ <svg class="ic ic-up" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V4M5.5 10.5 12 4l6.5 6.5"></path></svg></a>
+      </div>
+    </footer>
+  </div>
+  </main>
 </body>
 </html>

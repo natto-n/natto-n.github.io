@@ -1,37 +1,67 @@
 <!doctype html>
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>スクショほうき | サポート · Support</title>
-<meta name="description" content="iPhone用アプリ「スクショほうき」の使い方、削除リストの見直し、復元、写真へのアクセス設定、よくある質問とお問い合わせ先。">
-<meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#f7faf9" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0e191b" media="(prefers-color-scheme: dark)">
-<link rel="canonical" href="https://natto-n.github.io/hoki/">
-<link rel="icon" type="image/png" href="mark.png">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>サポート | スクショほうき – Natto Apps</title>
+  <meta name="description" content="iPhone用アプリ「スクショほうき」の使い方、削除リストの見直し、復元、写真へのアクセス設定、よくある質問とお問い合わせ先。">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://natto-n.github.io/hoki/">
+  <meta name="theme-color" content="#f6f8f5">
+  <link rel="icon" href="/loft/natto.svg" type="image/svg+xml">
+  <link rel="preload" href="/loft/dm-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/loft/site.css">
+  <link rel="stylesheet" href="/loft/docs/help.css">
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("natto-color")==="night")document.documentElement.dataset.theme="night"}catch{}</script>
+  <script defer src="/loft/docs/help.js"></script>
 </head>
-<body>
-<div id="en" lang="en" class="wrap support">
-<header>
-  <a class="brand" href="./#en"><img src="mark.png" width="42" height="42" alt=""><span lang="ja">スクショほうき</span></a>
-  <nav aria-label="Pages and language">
-    <a class="other" href="privacy.html#en">Privacy policy</a>
-    <a class="lang" href="#ja" lang="ja"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M3 12h18"/></svg>日本語</a>
-  </nav>
-</header>
-<main>
-<div class="intro">
-  <h1>Support</h1>
-  <p>Swiping left does not delete a screenshot. The app keeps it in a list until you confirm the deletion in Photos. The labels below match the Japanese app.</p>
-</div>
+<body id="top" class="doc support" data-title-en="Support | スクショほうき – Natto Apps">
+  <a href="#main" class="skip" data-ja="本文へ移動" data-en="Skip to content">本文へ移動</a>
+  <header>
+    <div class="wrap head">
+      <a class="identity" href="/" aria-label="Natto Apps ホーム"><img src="/loft/natto.svg" alt="" width="43" height="43">Natto Apps</a>
+      <nav aria-label="メイン" id="menu">
+        <a href="/#apps"><span data-ja="アプリ一覧" data-en="Apps">アプリ一覧</span></a>
+        <a href="/#about"><span data-ja="プロフィール" data-en="About">プロフィール</span></a>
+        <a href="/#contact"><svg class="ic ic-mail" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 6.4 12 13l8.6-6.6M4.8 5h14.4A1.8 1.8 0 0 1 21 6.8v10.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.2V6.8A1.8 1.8 0 0 1 4.8 5Z"></path></svg><span data-ja="お問い合わせ" data-en="Contact">お問い合わせ</span></a>
+      </nav>
+      <div class="settings">
+        <button type="button" class="icon-button" id="theme" aria-label="夜の景色に切り替える"><svg class="ic ic-moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.6 14.7A9 9 0 0 1 9.3 3.4a9.1 9.1 0 1 0 11.3 11.3Z"></path></svg><svg class="ic ic-sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M19 5l-1.4 1.4M5 19l1.4-1.4M19 19l-1.4-1.4"></path></svg></button>
+        <button type="button" class="icon-button" id="menuToggle" aria-expanded="false" aria-controls="menu" aria-label="メニューを開く"><svg class="ic ic-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"></path></svg><svg class="ic ic-cross" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5.2 5.2 13.6 13.6m0-13.6L5.2 18.8"></path></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+  <div class="locale" lang="en" id="en">
+    <div class="hero-help">
+      <div class="wrap doc-hero">
+        <div class="heading">
+          <p class="byline">スクショほうき</p>
+          <h1>Support</h1>
+          
+          <a class="contact-button" href="#en-contact"><svg class="ic ic-mail" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 6.4 12 13l8.6-6.6M4.8 5h14.4A1.8 1.8 0 0 1 21 6.8v10.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.2V6.8A1.8 1.8 0 0 1 4.8 5Z"></path></svg>Contact support</a>
+        </div>
+        <img class="object" src="/loft/docs/hoki.webp" width="672" height="420" alt="" fetchpriority="high">
+      </div>
+      <div class="wrap doc-switch">
+        <div class="links" role="navigation" aria-label="Related pages"><a href="index.html#en" aria-current="page">Support</a><a href="privacy.html#en">Privacy Policy</a></div><a class="langs" lang="ja" hreflang="ja" href="#ja"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c5 4 5 14 0 18C7 17 7 7 12 3Z"></path></svg>日本語</a>
+      </div>
+    </div>
+    <div class="wrap doc-content" id="body-en">
+      <aside class="directory-help" aria-label="On this page">
+        <details open>
+          <summary>On this page</summary>
+          <ul><li class=""><a href="#en-section-1">Frequently asked questions</a></li><li class=""><a href="#en-section-2">Report an inappropriate ad</a></li><li class=""><a href="#en-contact">Contact</a></li></ul>
+        </details>
+      </aside>
+      <article class="reading"><p>Swiping left does not delete a screenshot. The app keeps it in a list until you confirm the deletion in Photos. The labels below match the Japanese app.</p>
+
 <div class="steps">
-  <div class="action back"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m7-7-7 7 7 7"/></svg></span><div><b>Left · Delete later</b><p>Add the screenshot to 削除リスト. Shredding is a visual effect.</p></div></div>
-  <div class="action forward"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></span><div><b>Right · Keep</b><p>Keep the screenshot in Photos and move on.</p></div></div>
-  <div class="confirm"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="m8 12 3 3 5-6"/></svg></span><div><b>Review before deleting</b><p>Open 削除リスト and tap an image to enlarge it. Tap 残す to take it off the list. Check the count, tap 写真から○枚を削除, then confirm on your iPhone.</p></div></div>
+  <div class="action back"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m7-7-7 7 7 7"></path></svg></span><div><b>Left · Delete later</b><p>Add the screenshot to 削除リスト. Shredding is a visual effect.</p></div></div>
+  <div class="action forward"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-7-7 7 7-7 7"></path></svg></span><div><b>Right · Keep</b><p>Keep the screenshot in Photos and move on.</p></div></div>
+  <div class="confirm"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"></rect><path d="m8 12 3 3 5-6"></path></svg></span><div><b>Review before deleting</b><p>Open 削除リスト and tap an image to enlarge it. Tap 残す to take it off the list. Check the count, tap 写真から○枚を削除, then confirm on your iPhone.</p></div></div>
 </div>
-<section>
+<section id="en-section-1">
 <h2>Frequently asked questions</h2>
 <details><summary>How do I undo a swipe?</summary><p>Tap 戻す to undo the last action. You can also open 削除リスト and tap 残す next to an image or 全て残す to keep all of them.</p></details>
 <details><summary>Can I recover a deleted screenshot?</summary><p>After confirming deletion, open Recently Deleted in Photos, select the image and tap Recover. You usually have 30 days. Permanently deleted photos cannot be restored. Deletions sync across devices using iCloud Photos. Only the person who added an item to a Shared Library can recover it. <a href="https://support.apple.com/en-us/104967">Apple’s recovery instructions</a></p></details>
@@ -43,38 +73,56 @@
 <details><summary>Why is swiping paused?</summary><p>To prevent mistakes, the app waits for all visible images to load. If you use iCloud Photos, check your internet connection and tap 再読込. If a photo has changed, review the list again before deleting.</p></details>
 <details><summary>Can I turn off animations or vibrations?</summary><p>Open the … menu to toggle シュレッダー演出 and 振動 separately. To repeat the tutorial, select スワイプを練習.</p></details>
 </section>
-<section>
+<section id="en-section-2">
   <h2>Report an inappropriate ad</h2>
   <p>Without tapping the ad, note when it appeared, what you saw and the advertiser’s name if available. No image is needed. <a href="mailto:natto.appstudio@gmail.com?subject=%E3%80%90%E3%82%B9%E3%82%AF%E3%82%B7%E3%83%A7%E3%81%BB%E3%81%86%E3%81%8D%E3%80%91Report%20an%20ad">Report the ad by email</a>.</p>
 </section>
-<section class="contact">
+<section class="reach" id="en-contact">
   <h2>Contact</h2>
   <p>For a bug, include the iPhone model, iOS and app versions and what you did just before the problem. Please leave out personal details and any screenshots you are sorting.</p>
-  <a class="mail" href="mailto:natto.appstudio@gmail.com?subject=%E3%80%90%E3%82%B9%E3%82%AF%E3%82%B7%E3%83%A7%E3%81%BB%E3%81%86%E3%81%8D%E3%80%91Support"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Email the developer</a>
-  <address>Developer · Yuma Maeda<br><a href="mailto:natto.appstudio@gmail.com">natto.appstudio@gmail.com</a></address>
+  <a class="cta" href="mailto:natto.appstudio@gmail.com?subject=%E3%80%90%E3%82%B9%E3%82%AF%E3%82%B7%E3%83%A7%E3%81%BB%E3%81%86%E3%81%8D%E3%80%91Support"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"></rect><path d="m3 6 9 7 9-7"></path></svg>Email the developer</a>
+  <address>Developer · Yuma<br><a href="mailto:natto.appstudio@gmail.com" class="mail-link">natto.appstudio@gmail.com</a></address>
 </section>
-</main>
-<footer><a href="privacy.html#en">Privacy policy</a><span>© 2026 Yuma Maeda</span></footer>
-</div>
-<div id="ja" lang="ja" class="wrap support">
-<header>
-  <a class="brand" href="./"><img src="mark.png" width="42" height="42" alt=""><span lang="ja">スクショほうき</span></a>
-  <nav aria-label="関連ページと言語">
-    <a class="other" href="privacy.html">プライバシーポリシー</a>
-    <a class="lang" href="#en" lang="en"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M3 12h18"/></svg>English</a>
-  </nav>
-</header>
-<main>
-<div class="intro">
-  <h1>サポート</h1>
-  <p>スワイプだけでは写真は消えません。<br>「削除リスト」で最後に確認します。</p>
-</div>
+</article>
+    </div>
+    <footer>
+      <div class="wrap end">
+        <a class="sign" href="/"><img src="/loft/natto.svg" alt="" width="29" height="29">© 2026 Yuma</a>
+        <a class="related" href="privacy.html#en">Privacy Policy</a>
+        <a class="up" href="#en">Back to top <svg class="ic ic-up" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V4M5.5 10.5 12 4l6.5 6.5"></path></svg></a>
+      </div>
+    </footer>
+  </div>
+  <div class="locale" lang="ja" id="ja">
+    <div class="hero-help">
+      <div class="wrap doc-hero">
+        <div class="heading">
+          <p class="byline">スクショほうき</p>
+          <h1>サポート</h1>
+          
+          <a class="contact-button" href="#contact"><svg class="ic ic-mail" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 6.4 12 13l8.6-6.6M4.8 5h14.4A1.8 1.8 0 0 1 21 6.8v10.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.2V6.8A1.8 1.8 0 0 1 4.8 5Z"></path></svg>お問い合わせ</a>
+        </div>
+        <img class="object" src="/loft/docs/hoki.webp" width="672" height="420" alt="" fetchpriority="high">
+      </div>
+      <div class="wrap doc-switch">
+        <div class="links" role="navigation" aria-label="関連ページ"><a href="index.html" aria-current="page">サポート</a><a href="privacy.html">プライバシーポリシー</a></div><a class="langs" lang="en" hreflang="en" href="#en"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c5 4 5 14 0 18C7 17 7 7 12 3Z"></path></svg>English</a>
+      </div>
+    </div>
+    <div class="wrap doc-content" id="body-ja">
+      <aside class="directory-help" aria-label="このページの内容">
+        <details open>
+          <summary>このページの内容</summary>
+          <ul><li class=""><a href="#section-1">よくある質問</a></li><li class=""><a href="#report">不適切な広告を報告</a></li><li class=""><a href="#contact">お問い合わせ</a></li></ul>
+        </details>
+      </aside>
+      <article class="reading"><p>スワイプだけでは写真は消えません。<br>「削除リスト」で最後に確認します。</p>
+
 <div class="steps">
-  <div class="action back"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m7-7-7 7 7 7"/></svg></span><div><b>左へ・あとで削除</b><p>削除リストに入れます。裁断は画面上の演出です。</p></div></div>
-  <div class="action forward"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></span><div><b>右へ・残す</b><p>そのまま残して、次の画像に進みます。</p></div></div>
-  <div class="confirm"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="m8 12 3 3 5-6"/></svg></span><div><b>最後に削除リストを確認</b><p>画像をタップして拡大できます。消したくない画像は「残す」で外し、枚数を確認して「写真から○枚を削除」を押します。最後にiPhoneで削除を確定します。</p></div></div>
+  <div class="action back"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m7-7-7 7 7 7"></path></svg></span><div><b>左へ・あとで削除</b><p>削除リストに入れます。裁断は画面上の演出です。</p></div></div>
+  <div class="action forward"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-7-7 7 7-7 7"></path></svg></span><div><b>右へ・残す</b><p>そのまま残して、次の画像に進みます。</p></div></div>
+  <div class="confirm"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"></rect><path d="m8 12 3 3 5-6"></path></svg></span><div><b>最後に削除リストを確認</b><p>画像をタップして拡大できます。消したくない画像は「残す」で外し、枚数を確認して「写真から○枚を削除」を押します。最後にiPhoneで削除を確定します。</p></div></div>
 </div>
-<section>
+<section id="section-1">
 <h2>よくある質問</h2>
 <details><summary>間違えて左に払ったら？</summary><p>直後なら画面下の「戻す」を押します。あとから気づいたときは「削除リスト」を開いて、該当する画像の「残す」を押してください。「全て残す」を選ぶと、リストを空にできます。</p></details>
 <details><summary>削除した写真を復元できますか？</summary><p>アプリの「戻す」は削除前の仕分けに使えます。削除を確定した後は、iPhoneの「写真」で「最近削除した項目」を開き、画像を選んで「復元」を押します。通常は削除から30日以内に復元できます。完全に削除した写真は復元できません。iCloud写真の削除は同期先にも反映されます。共有ライブラリでは、追加した人だけが復元できます。<a href="https://support.apple.com/ja-jp/104967">Appleの復元手順</a></p></details>
@@ -90,14 +138,22 @@
   <h2>不適切な広告を報告</h2>
   <p>広告をタップせず、表示された日時と内容、分かれば広告主の名前をお知らせください。写真の添付は不要です。<a href="mailto:natto.appstudio@gmail.com?subject=%E3%80%90%E3%82%B9%E3%82%AF%E3%82%B7%E3%83%A7%E3%81%BB%E3%81%86%E3%81%8D%E3%80%91%E4%B8%8D%E9%81%A9%E5%88%87%E3%81%AA%E5%BA%83%E5%91%8A%E3%81%AE%E5%A0%B1%E5%91%8A">広告についてメールで報告する</a></p>
 </section>
-<section class="contact">
+<section class="reach" id="contact">
   <h2>お問い合わせ</h2>
   <p>不具合については、iPhoneの機種、iOSとアプリのバージョン、問題が起きる直前の操作をお知らせください。個人情報や整理中のスクショを送る必要はありません。</p>
-  <a class="mail" href="mailto:natto.appstudio@gmail.com?subject=%E3%80%90%E3%82%B9%E3%82%AF%E3%82%B7%E3%83%A7%E3%81%BB%E3%81%86%E3%81%8D%E3%80%91%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>メールで問い合わせる</a>
-  <address>開発者　Yuma Maeda<br><a href="mailto:natto.appstudio@gmail.com">natto.appstudio@gmail.com</a></address>
+  <a class="cta" href="mailto:natto.appstudio@gmail.com?subject=%E3%80%90%E3%82%B9%E3%82%AF%E3%82%B7%E3%83%A7%E3%81%BB%E3%81%86%E3%81%8D%E3%80%91%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"></rect><path d="m3 6 9 7 9-7"></path></svg>メールで問い合わせる</a>
+  <address>開発者　Yuma<br><a href="mailto:natto.appstudio@gmail.com" class="mail-link">natto.appstudio@gmail.com</a></address>
 </section>
-</main>
-<footer><a href="privacy.html">プライバシーポリシー</a><span>© 2026 Yuma Maeda</span></footer>
-</div>
+</article>
+    </div>
+    <footer>
+      <div class="wrap end">
+        <a class="sign" href="/"><img src="/loft/natto.svg" alt="" width="29" height="29">© 2026 Yuma</a>
+        <a class="related" href="privacy.html">プライバシーポリシー</a>
+        <a class="up" href="#ja">ページ上部へ <svg class="ic ic-up" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V4M5.5 10.5 12 4l6.5 6.5"></path></svg></a>
+      </div>
+    </footer>
+  </div>
+  </main>
 </body>
 </html>

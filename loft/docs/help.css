@@ -1,0 +1,192 @@
+/* Natto Apps: document styles extend the homepage styles and its day/night palette. */
+.doc { --paper-tint: #f5f8f7; --marker: #d3eae3; --shift: clamp(38px,4.4vw,64px) }
+[data-theme=night] .doc { --paper-tint: #172b3a; --marker: #2d5957 }
+.doc .wrap { max-width: 1120px }
+.doc .head { max-width: 1184px }
+.doc #main { scroll-margin-top: 100px }
+.doc .locale { scroll-margin-top: 94px }
+.doc .locale#en { display: none }
+.doc .locale#en:target, .doc .locale#en:has(:target), .doc.english .locale#en { display: block }
+.doc .locale#en:target ~ #ja, .doc .locale#en:has(:target) ~ #ja, .doc.english .locale#ja { display: none }
+/* Keep native language links available when scripting is unavailable. */
+@supports not selector(div:has(:target)) {
+  :root:not(.js) .doc .locale#en { display: block }
+}
+.hero-help { background: var(--sky); border-bottom: 1px solid var(--rule) }
+.doc-hero { display: grid; grid-template-columns: minmax(0,1.6fr) minmax(0,1fr); align-items: center; padding: 10px 0 23px; min-height: 260px; gap: 2% }
+.heading { padding-block: 18px }
+.heading .byline { font-size: clamp(17px,1.51vw,21px); letter-spacing: .001em; line-height: 1.5; margin-bottom: 10px }
+.heading .byline::before { width: 27px }
+.heading h1 { letter-spacing: -.045em; line-height: 1.31; font-size: clamp(36px,3.83vw,52px); white-space: normal; word-break: normal; overflow-wrap: anywhere; font-feature-settings: normal }
+.heading .revision { margin-top: 17px; font-size: 14px; font-weight: 500; color: var(--text); line-height: 1.7 }
+.object { width: min(100%,393px); justify-self: end; filter: drop-shadow(0 12px 7px rgba(15,58,58,.12)); max-height: 247px; object-fit: contain }
+[data-theme=night] .object { filter: drop-shadow(0 12px 8px rgba(0,0,0,.23)); }
+.contact-button, .reading a.cta { display: inline-flex; justify-content: center; align-items: center; gap: 10px; padding: 12px 20px; font-size: 15px; font-weight: 700; line-height: 1.5; text-decoration: none; color: #fff; background: var(--btn); border-radius: 8px; transition: background .18s; margin-top: 23px }
+.contact-button .ic, .reading a.cta svg { width: 20px; height: 20px; flex: none }
+.doc-switch, .links, .links a, .langs, .sign { display: flex; align-items: center }
+.doc-switch { justify-content: space-between; column-gap: 26px }
+.links { gap: clamp(25px,3.1vw,46px) }
+.links a, .langs { min-height: 58px; white-space: nowrap; line-height: 1.4; font-size: 15px; font-weight: 600; color: var(--text) }
+.links a[aria-current=page] { position: relative; color: var(--accent); font-weight: 700 }
+.links a[aria-current=page]::after { position: absolute; content: ""; bottom: -1px; height: 3px; width: 100%; border-radius: 3px; background: currentColor }
+.langs { gap: 7px; font-size: 14px; font-family: var(--sans); font-weight: 700 }
+.langs svg { width: 19px; height: 19px }
+.doc-content { display: grid; grid-template-columns: minmax(165px,.95fr) minmax(0,2.65fr); gap: clamp(46px,6vw,88px); padding: var(--shift) 0 clamp(75px,7.2vw,116px); align-items: start }
+.directory-help { position: sticky; top: 34px; max-height: calc(100vh - 65px); max-height: calc(100dvh - 65px); overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; padding-inline-end: 4px }
+.directory-help details { margin: 0 }
+.directory-help summary, .reading summary { list-style: none }
+.directory-help summary::-webkit-details-marker, .reading summary::-webkit-details-marker { display: none }
+.directory-help summary { color: var(--ink); font-size: 15px; font-weight: 700; padding: 1px 0 14px; line-height: 1.7; user-select: none }
+.directory-help ul { list-style: none; padding: 0; margin: 0 }
+.directory-help a { position: relative; display: block; padding: 7px 9px 7px 17px; color: var(--text); font-size: 14px; line-height: 1.6; border-left: 2px solid var(--rule) }
+.directory-help a[aria-current] { color: var(--accent); font-weight: 700; border-left-color: currentColor }
+.directory-help a:focus-visible { outline-offset: -3px }
+.directory-help li.sub a { padding-left: 31px; font-size: 13px }
+.reading { min-width: 0; color: var(--text); font-size: 16px; line-height: 1.94; font-weight: 400; letter-spacing: .008em; line-break: strict }
+.reading:lang(en) { letter-spacing: .002em; line-height: 1.8; font-size: 17px }
+.reading > section, .reading > aside { padding: 34px 0 0; border-top: 1px solid var(--rule); margin: 37px 0 0 }
+.reading > :is(section,aside):first-child { margin-top: 0; padding-top: 0; border-top: 0 }
+.reading [id] { scroll-margin-top: 20px }
+.reading h2, .reading h3, .reading h4, .reading strong, .reading b { color: var(--ink); font-weight: 700 }
+.reading h2 { font-size: clamp(21px,1.9vw,26px); line-height: 1.52; letter-spacing: -.017em; margin-bottom: 17px }
+.reading h3, .reading h4 { font-size: 18px; line-height: 1.67; margin: 25px 0 7px }
+.reading h3.group { color: var(--accent); margin-top: 29px; font-size: 17px }
+.reading p, .reading ul, .reading ol, .reading dl { margin: .76em 0 0 }
+.reading p:first-child, .reading h3:first-child, .reading ul:first-child, .reading ol:first-child, .reading :is(h3, h4) + p { margin-top: 0 }
+.reading ul, .reading ol { padding-left: 1.55em }
+.reading li + li { margin-top: .48em }
+.reading li::marker { color: var(--accent); font-weight: 700 }
+.reading a { color: var(--accent); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: color-mix(in srgb,currentColor 46%,transparent); overflow-wrap: anywhere }
+.reading a.cta { margin: 14px 0 4px }
+.reading a.cta:only-child { margin-top: 0 }
+.reading .mail-link { font-weight: 600; font-size: 1em; word-break: break-word }
+.reading address, .reading .detail-address { font-size: 14px; font-style: normal; color: var(--muted); margin-top: 18px; line-height: 1.8 }
+.reading :is(.small,.variant,.note,small,.detail-app-name,.version-badge) { font-size: 14px; color: var(--muted); line-height: 1.8 }
+.reading .detail-app-name, .reading .catch { font-size: 19px; color: var(--ink); font-weight: 700 }
+.reading .note { padding: 5px 0 5px 17px; margin-block: 18px; border-left: 3px solid var(--marker); color: var(--text) }
+.reading .reach { scroll-margin-top: 24px }
+.reading :is(.important-box,.info-box,.feature-box,.game-rules,.highlight-box,.example,.calc,.features) { padding: 20px 24px; border-radius: 12px; background: var(--paper-tint); margin-block: 18px }
+.reading .example { color: var(--ink); text-align: center; font-size: 20px; font-weight: 600 }
+.reading .example b { color: var(--accent); background: var(--marker); border-radius: 6px; padding: 5px 9px; margin-inline: 6px }
+.reading .features { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 3px 24px }
+.reading .feature-item { display: flex; align-items: baseline; gap: 10px; padding-block: 4px; font-size: 15px; font-weight: 500 }
+.reading .feature-item::before { content:""; display: block; width: 6px; height: 6px; background: var(--accent); flex: none; border-radius: 50%; transform: translateY(-2px) }
+.reading .detail-intro, .reading .detail-lead { font-size: inherit; line-height: inherit; color: var(--text); margin-block: 0 }
+.reading .calc { display: flex; align-items: center; justify-content: space-between; gap: 30px }
+.reading .calc b { display: block; font-size: 15px }
+.reading .calc > div { text-align: right }
+.reading .calc strong { font: 700 28px/1.2 var(--sans); color: var(--accent); margin-right: 4px }
+.reading .step, .reading div.steps > div { display: flex; gap: 17px; align-items: flex-start; margin-top: 20px }
+.reading .symbol { display: grid; flex: none; width: 43px; height: 43px; place-items: center; background:var(--paper-tint); color: var(--accent); border-radius: 50% }
+.reading .symbol svg { width: 22px; height: 22px }
+.reading div.steps p, .reading ol.steps p { margin-top: .12em }
+.reading .link-row { display: flex; align-items: center; padding-block: 14px; gap: 18px; text-decoration: none }
+.reading .link-row + .link-row { border-top: 1px solid var(--rule) }
+.reading .link-row strong { color: var(--accent) }
+.row-text span { display: block; color: var(--text); font-weight: 400; font-size: 14px }
+.reading .chips { margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 8px 16px }
+.reading .chip { font-size: 13px; display: flex; gap: 6px; align-items: center }
+.reading .chip i { width: 13px; height: 13px; border-radius: 4px }
+.reading .tag { display: inline-block; font-size: 14px; font-weight: 600; color: var(--accent) }
+.reading table { width: 100%; table-layout: fixed; margin: 20px 0; border-collapse: collapse; font-size: 15px; line-height: 1.73 }
+.reading th, .reading td { padding: 13px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule) }
+.reading th { color: var(--ink); background: var(--paper-tint) }
+.reading dt { margin-top: 21px; color: var(--ink); font-weight: 700 }
+.reading dd { margin: 6px 0 0 }
+.reading details { border-bottom: 1px solid var(--rule) }
+.reading details:first-of-type { margin-top: 12px; border-top: 1px solid var(--rule) }
+.reading :not(details) + details { border-top: 1px solid var(--rule); margin-top: 13px }
+.reading details + :not(details) { margin-top: 24px }
+.reading summary { display: block; padding: 17px 44px 17px 0; font-weight: 600; color: var(--ink); line-height: 1.72; position: relative; cursor: pointer }
+.reading summary::before, .reading summary::after { content: ""; width: 14px; height: 2px; position: absolute; top: calc(50% - 1px); right: 9px; background: var(--accent); border-radius: 2px }
+.reading summary::after { transform: rotate(90deg); transition: transform .15s }
+.reading details[open] summary { color: var(--accent); padding-bottom: 9px }
+.reading details[open] summary::after { transform: none }
+.reading details > :nth-child(2) { margin-top: 0 }
+.reading details > :last-child:not(summary) { padding-bottom: 21px }
+.reading .faq-a, .reading .faq-answer { margin: 0 }
+.doc summary:focus-visible { outline: 3px solid #e99c52; outline-offset: 2px }
+.doc .end { margin: auto }
+.doc .sign { margin-right: auto; gap: 8px; font: 700 14px/1.5 var(--sans) }
+@media (hover:hover) {
+  .reading a:hover, .directory-help a:hover, .links a:hover, .langs:hover, .reading summary:hover { color: var(--accent); text-decoration-color: currentColor }
+  .directory-help a:hover { border-color: currentColor }
+  .contact-button:hover, .reading a.cta:hover { color: white; background: var(--hover) }
+}
+@media (min-width: 901px) {
+  .directory-help summary { pointer-events: none }
+  .directory-help .mobile-toggle { display: none }
+}
+@media (max-width: 900px) {
+  .doc { --shift: 28px }
+  .doc-hero { grid-template-columns: 1.35fr 1fr; min-height: 205px; padding: 4px 0 9px }
+  .heading h1 { font-size: clamp(28px,4.1vw,37px) }
+  .heading .byline { font-size: 17px }
+  .heading .revision { margin-top: 12px }
+  .contact-button { margin-top: 17px; font-size: 14px; padding: 11px 16px }
+  .doc-content { grid-template-columns: minmax(0,1fr); gap: 28px; padding-bottom: 55px }
+  .directory-help { position: static; max-height: none; padding: 0; overflow: visible }
+  .directory-help details { padding: 0 18px; border-radius: 10px; background: var(--paper-tint) }
+  .directory-help summary { position: relative; padding: 15px 29px 15px 0; font-size: 14px; cursor: pointer }
+  .directory-help summary::after { position: absolute; content: ""; right: 5px; top: calc(50% - 7px); display: block; width: 8px; height: 8px; border-right: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(45deg) }
+  .directory-help details[open] summary::after { top: calc(50% - 3px); transform: rotate(225deg) }
+  .directory-help ul { padding-bottom: 14px }
+  .directory-help a { padding-block: 10px }
+}
+@media (max-width: 650px) {
+  .doc { --shift: 22px }
+  .doc-hero { display: flex; position: relative; min-height: 160px; padding-block: 22px 17px; gap: 0 }
+  .heading { position: relative; z-index: 1; width: 66%; padding: 0 }
+  .privacy .heading, .terms .heading { width: 75% }
+  .heading .byline { font-size: clamp(13.5px,3.6vw,17px); gap: 8px; margin-bottom: 6px }
+  .heading .byline::before { width: 16px }
+  .heading h1 { font-size: clamp(27px,6.4vw,34px) }
+  .privacy .heading h1 { font-size: clamp(20px,5.56vw,31px) }
+  .heading .revision { font-size: 12px; line-height: 1.72; margin-top: 11px }
+  .object { position: absolute; width: min(51%,225px); right: -5%; top: 50%; transform: translateY(-50%) }
+  :is(.privacy,.terms) .object { width: min(36%,165px); right: -5.7% }
+  .contact-button { margin-top: 16px; font-size: 13px; padding: 10px 15px; gap: 7px }
+  .contact-button .ic { width: 17px; height: 17px }
+  .doc-switch { gap: 8px; position: relative }
+  .links { gap: clamp(13px,4.3vw,25px) }
+  .links a, .langs { font-size: clamp(12px,3.35vw,14px); min-height: 51px; letter-spacing: -.015em }
+  .langs { gap: 4px }
+  .langs svg { width: 16px; height: 16px }
+  .doc-content { gap: 24px }
+  .reading, .reading:lang(en) { font-size: 15.5px; line-height: 1.9 }
+  .reading > section, .reading > aside { margin-top: 28px; padding-top: 26px }
+  .reading h2 { font-size: 20px; line-height: 1.54; margin-bottom: 13px }
+  .reading h3, .reading h4 { font-size: 17px }
+  .reading :is(.important-box,.info-box,.feature-box,.game-rules,.highlight-box,.example,.calc,.features) { padding: 16px 17px; margin-block: 14px }
+  .reading table { font-size: 14px }
+  .reading .features { grid-template-columns: 1fr }
+  .reading th, .reading td { padding: 10px }
+  .reading .calc { gap: 10px; font-size: 13px }
+  .reading .calc strong { font-size: 22px }
+  .reading .calc b { font-size: 14px }
+  .reading .step, .reading div.steps > div { gap: 12px }
+  .reading .symbol { width: 35px; height: 35px }
+  .reading .symbol svg { width: 20px; height: 20px }
+  .reading summary { padding-right: 33px }
+  .reading summary::before, .reading summary::after { right: 4px }
+}
+@media (max-width: 760px) {
+  .doc .end .related { grid-row: 2; grid-column: 1 / -1 }
+}
+@media (max-width: 374px) {
+  .heading .byline { font-size: 13px; gap: 6px }
+  .heading .byline::before { width: 10px }
+  .privacy .heading h1 { font-size: 19px }
+  .links { gap: 12px }
+  .langs svg { display: none }
+  .contact-button { padding: 10px 12px }
+}
+@media print {
+  .doc header, .doc-switch, .directory-help, .contact-button, .doc footer { display:none }
+  .doc .wrap { width: 100%; max-width: none }
+  .doc .doc-content, .doc .doc-hero { display: block; padding: 12px 0; min-height: auto }
+  .object { display: none }
+  .reading > section, .reading > aside { padding-top: 12px; margin-top: 15px }
+  .reading h2, .reading h3 { break-after: avoid }
+  .reading details, tr, li { break-inside: avoid }
+}

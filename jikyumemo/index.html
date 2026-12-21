@@ -1,28 +1,63 @@
 <!doctype html>
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
-<meta name="referrer" content="no-referrer">
-<meta name="color-scheme" content="light dark">
-<meta name="description" content="シンプルな時給メモ帳の使い方。給与、交通費、勤務メモ、時給グラフ、記録の編集・削除、お問い合わせ方法。">
-<title>サポート | シンプルな時給メモ帳</title>
-<style>
-*{box-sizing:border-box} :root{color-scheme:light dark; --ink:#103432;--sub:#425d5b;--accent:#00685c;--edge:#cce0dc;--soft:#def5ed;--paper:#fcfefd;--btn:#016b5e;--ring:#be7b00}
-@media(prefers-color-scheme:dark){:root{--ink:#e7f9f6;--sub:#bcd9d3;--accent:#74e7ce;--edge:#31504a;--soft:#123c36;--paper:#0c1e1d;--btn:#00685d;--ring:#ffd274}}
-body{margin:0 auto;padding:0 24px;max-width:794px;background:var(--paper);color:var(--ink);font:1rem/1.83 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;overflow-wrap:anywhere} a{color:var(--accent);text-underline-offset:4px}a:focus-visible,summary:focus-visible{outline:3px solid var(--ring);outline-offset:4px}nav,footer,.brand,aside{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav,footer{padding:20px 0;font-size:.91rem}nav a{font-weight:650;text-decoration:none}nav a:hover,summary:hover{text-decoration:underline}.brand{font-size:1.2rem;color:var(--ink);letter-spacing:.02em}header{margin:21px 0 25px}h1{font-size:clamp(1.64rem,5.7vw,2.38rem);letter-spacing:-.032em;line-height:1.36;margin:0 0 14px;word-break:keep-all;overflow-wrap:anywhere}p{margin:0;color:var(--sub)}p+p{margin-top:10px}h2{font-size:1.2rem;margin:0 0 9px;line-height:1.56}.calc,aside{padding:clamp(20px,4vw,30px);background:var(--soft);border-radius:22px;margin:24px 0 34px}.calc{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}.calc p{color:var(--ink)}.calc strong{font-size:2.5rem;letter-spacing:-.034em;font-variant-numeric:tabular-nums;line-height:1.23}.calc b{color:var(--accent);font-size:1.08rem;display:block}.calc small{font-size:1rem;margin-left:5px}details,section{border-top:1px solid var(--edge)}section{padding:24px 0}summary{list-style:none;cursor:pointer;padding:20px 0;font-weight:650;line-height:1.63;display:flex;align-items:center;justify-content:space-between;gap:15px}summary::-webkit-details-marker{display:none}summary:after{content:'＋';color:var(--accent);font-size:1.25rem}details[open] summary:after{content:'−'}details[open]{padding-bottom:24px}details[open] summary{padding-bottom:9px}details p{max-width:660px}aside{display:block;margin-bottom:24px}aside a{font-weight:600}.button{display:inline-block;text-decoration:none;padding:11px 19px;color:white;background:var(--btn);border-radius:12px;margin:16px 0 12px}.button:hover{filter:brightness(1.12)}address{font-size:.94rem;font-style:normal;color:var(--sub)}footer{border-top:1px solid var(--edge);color:var(--sub);margin-bottom:24px}.date{font-size:.91rem;margin-top:13px}
-@media(max-width:440px){body{padding:0 18px}nav{padding:16px 0}nav svg{width:36px;height:36px}header{margin-top:15px}.calc{gap:17px}.calc strong{font-size:2.15rem}.button{width:100%;text-align:center}.brand{gap:9px}}
-@media(max-width:560px){.brand{font-size:1rem;gap:6px}nav{gap:8px}nav>.brand svg{width:28px;height:28px}nav>a:not(.brand){font-size:.81rem}h1{font-size:1.85rem} .calc{align-items:flex-start;flex-direction:column} }
- .variant{font-size:.93rem;border-left:3px solid var(--accent);padding:8px 14px;color:var(--sub)}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>サポート | シンプルな時給メモ帳 – Natto Apps</title>
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="シンプルな時給メモ帳の使い方。給与、交通費、勤務メモ、時給グラフ、記録の編集・削除、お問い合わせ方法。">
+  <link rel="canonical" href="https://natto-n.github.io/jikyumemo/">
+  <meta name="theme-color" content="#f6f8f5">
+  <link rel="icon" href="/loft/natto.svg" type="image/svg+xml">
+  <link rel="preload" href="/loft/dm-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/loft/site.css">
+  <link rel="stylesheet" href="/loft/docs/help.css">
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("natto-color")==="night")document.documentElement.dataset.theme="night"}catch{}</script>
+  <script defer src="/loft/docs/help.js"></script>
 </head>
-<body>
-<nav aria-label="サイト内"><a href="./" class="brand"><svg width="42" height="42" viewBox="0 0 84 84" aria-hidden="true"><rect width="84" height="84" rx="19" fill="#00746a"/><circle cx="37" cy="37" r="27" fill="white"/><circle cx="37" cy="37" r="22" fill="none" stroke="#c1e8df" stroke-width="2"/><path d="M27 27l10 10 12-9" fill="none" stroke="#074e4a" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="57" cy="57" r="17" fill="#ffcf52" stroke="#eca935" stroke-width="2"/><path d="M51 49l6 8 6-8m-6 8v9m-6-9h12m-12 4h12" stroke="#074e4a" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>シンプルな時給メモ帳</a><a href="#contact">お問い合わせ</a></nav>
-<main><header><h1>シンプルな時給メモ帳の使い方</h1>
-<p>時給と出退勤時刻、休憩を入力すると、実働時間と給与の目安が表示されます。「勤務を記録」を押すと、月の合計に反映されます。</p>
-<p class="variant">旧名称は「時給メモ」です。交通費、メモ、グラフ、テーマカラーは新しいバージョンの機能です。お使いの版によって表示が異なります。</p></header>
+<body id="top" class="doc support">
+  <a href="#main" class="skip" data-ja="本文へ移動" data-en="Skip to content">本文へ移動</a>
+  <header>
+    <div class="wrap head">
+      <a class="identity" href="/" aria-label="Natto Apps ホーム"><img src="/loft/natto.svg" alt="" width="43" height="43">Natto Apps</a>
+      <nav aria-label="メイン" id="menu">
+        <a href="/#apps"><span data-ja="アプリ一覧" data-en="Apps">アプリ一覧</span></a>
+        <a href="/#about"><span data-ja="プロフィール" data-en="About">プロフィール</span></a>
+        <a href="/#contact"><svg class="ic ic-mail" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 6.4 12 13l8.6-6.6M4.8 5h14.4A1.8 1.8 0 0 1 21 6.8v10.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.2V6.8A1.8 1.8 0 0 1 4.8 5Z"></path></svg><span data-ja="お問い合わせ" data-en="Contact">お問い合わせ</span></a>
+      </nav>
+      <div class="settings">
+        <button type="button" class="icon-button" id="theme" aria-label="夜の景色に切り替える"><svg class="ic ic-moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.6 14.7A9 9 0 0 1 9.3 3.4a9.1 9.1 0 1 0 11.3 11.3Z"></path></svg><svg class="ic ic-sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M19 5l-1.4 1.4M5 19l1.4-1.4M19 19l-1.4-1.4"></path></svg></button>
+        <button type="button" class="icon-button" id="menuToggle" aria-expanded="false" aria-controls="menu" aria-label="メニューを開く"><svg class="ic ic-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"></path></svg><svg class="ic ic-cross" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5.2 5.2 13.6 13.6m0-13.6L5.2 18.8"></path></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+  <div class="locale" lang="ja">
+    <div class="hero-help">
+      <div class="wrap doc-hero">
+        <div class="heading">
+          <p class="byline">シンプルな時給メモ帳</p>
+          <h1>サポート</h1>
+          
+          <a class="contact-button" href="#contact"><svg class="ic ic-mail" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 6.4 12 13l8.6-6.6M4.8 5h14.4A1.8 1.8 0 0 1 21 6.8v10.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.2V6.8A1.8 1.8 0 0 1 4.8 5Z"></path></svg>お問い合わせ</a>
+        </div>
+        <img class="object" src="/loft/docs/jikyumemo.webp" width="672" height="420" alt="" fetchpriority="high">
+      </div>
+      <div class="wrap doc-switch">
+        <div class="links" role="navigation" aria-label="関連ページ"><a href="index.html" aria-current="page">サポート</a><a href="privacy.html">プライバシーポリシー</a></div>
+      </div>
+    </div>
+    <div class="wrap doc-content" id="body-ja">
+      <aside class="directory-help" aria-label="このページの内容">
+        <details open>
+          <summary>このページの内容</summary>
+          <ul><li class=""><a href="#section-1">よくある質問</a></li><li class=""><a href="#contact">お問い合わせ</a></li></ul>
+        </details>
+      </aside>
+      <article class="reading"><p>時給と出退勤時刻、休憩を入力すると、実働時間と給与の目安が表示されます。「勤務を記録」を押すと、月の合計に反映されます。</p>
+<p class="variant">旧名称は「時給メモ」です。交通費、メモ、グラフ、テーマカラーは新しいバージョンの機能です。お使いの版によって表示が異なります。</p>
 <div class="calc"><p><b>時給1,200円の場合</b>9:00〜18:00・休憩60分</p><div><b>実働8時間</b><strong>9,600</strong><small>円</small></div></div>
-<h2>よくある質問</h2>
+<section id="section-1"><h2>よくある質問</h2>
 <details open><summary>給与はどう計算していますか？</summary><p>出勤から退勤までの時間から休憩を引き、実働分数に時給を掛けて60で割ります。勤務ごとに1円未満を四捨五入します。深夜・残業・休日の割増や税金、社会保険料は計算しません。入力した交通費は給与と分けて集計します。</p></details>
 <details><summary>交通費を含めるには？</summary><p>計算画面の「交通費」をタップし、その勤務で支給される往復分を入力します。例えば、給与9,600円に交通費460円を加えると、受取額の目安は10,060円です。日給を入力したときの換算時給には交通費を含めません。</p><p>いつも同じ金額なら、歯車の「設定」で「いつもの交通費」をオンにしてください。徒歩で出勤した日などは勤務ごとに0円にできます。設定を変更しても、保存した記録はそのままです。1日に複数回勤務し、交通費の支給が1回のときは、いずれか1件だけに入力します。</p></details>
 <details><summary>勤務メモを残すには？</summary><p>「メモ」をタップし、勤務先や担当した作業などを300文字以内で入力します。「完了」で計算画面に戻り、「勤務を記録」を押すと保存できます。記録済みの勤務にも、一覧で勤務を選んでメモを追加できます。</p></details>
@@ -36,10 +71,19 @@ body{margin:0 auto;padding:0 24px;max-width:794px;background:var(--paper);color:
 <details><summary>色やダークモードを変更するには？</summary><p>左上の歯車をタップして「ダーク」を選びます。「自動」を選ぶとiPhoneの外観設定に連動します。テーマカラーは8色から選べます。</p></details>
 <details><summary>広告の設定はどこにありますか？</summary><p>Googleの広告機能を使う版では、変更可能な場合に「設定」に「広告のプライバシー設定」が表示されます。アプリが勤務記録、交通費やメモを広告リクエストに含めることはありません。</p></details>
 <details><summary>機種変更後も記録は使えますか？</summary><p>勤務履歴は端末のアプリ内に保存されます。アプリ独自のアカウントによる同期機能はありません。機種変更前にiPhoneのバックアップ設定を確認し、必要な記録をお手元にお控えください。</p></details>
-<aside id="contact"><h2>お問い合わせ</h2>
+</section><section id="contact" class="reach"><h2>お問い合わせ</h2>
 <p>不具合のご報告には、iPhoneの機種、iOSのバージョン、問題が起きたときの操作をお書きください。勤務先や給与など、個人が特定できる情報の記載は不要です。</p>
-<a class="button" href="mailto:natto.appstudio@gmail.com?subject=%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB%E3%81%AA%E6%99%82%E7%B5%A6%E3%83%A1%E3%83%A2%E5%B8%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
-<address>開発者　Yuma Maeda<br><a href="mailto:natto.appstudio@gmail.com?subject=%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB%E3%81%AA%E6%99%82%E7%B5%A6%E3%83%A1%E3%83%A2%E5%B8%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">natto.appstudio@gmail.com</a></address></aside></main>
-<footer><span>© 2026 Yuma Maeda</span><a href="privacy.html">プライバシーポリシー</a></footer>
+<a class="cta" href="mailto:natto.appstudio@gmail.com?subject=%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB%E3%81%AA%E6%99%82%E7%B5%A6%E3%83%A1%E3%83%A2%E5%B8%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+<address>開発者　Yuma<br><a href="mailto:natto.appstudio@gmail.com?subject=%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB%E3%81%AA%E6%99%82%E7%B5%A6%E3%83%A1%E3%83%A2%E5%B8%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6" class="mail-link">natto.appstudio@gmail.com</a></address></section></article>
+    </div>
+    <footer>
+      <div class="wrap end">
+        <a class="sign" href="/"><img src="/loft/natto.svg" alt="" width="29" height="29">© 2026 Yuma</a>
+        <a class="related" href="privacy.html">プライバシーポリシー</a>
+        <a class="up" href="#top">ページ上部へ <svg class="ic ic-up" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V4M5.5 10.5 12 4l6.5 6.5"></path></svg></a>
+      </div>
+    </footer>
+  </div>
+  </main>
 </body>
 </html>

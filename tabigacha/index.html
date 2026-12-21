@@ -1,22 +1,62 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#fffaed">
-<meta name="description" content="旅ガチャきっぷの使い方、抽選と10連の仕組み、プレミアムの購入・復元、切符の共有に関するよくある質問とお問い合わせ。">
-<title>サポート | 旅ガチャきっぷ</title>
-<style>
-*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:#fffaed;color:#162d45;font:16px/1.95 system-ui,-apple-system,'Hiragino Sans','Meiryo',sans-serif;line-break:strict;overflow-wrap:anywhere}
-nav,main,footer{max-width:790px;margin:auto;padding:0 22px}nav,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}nav{padding-block:20px;border-bottom:2px solid #162d45}a{color:#065886;text-underline-offset:.22em}a:focus-visible,summary:focus-visible{outline:3px solid #dd5917;outline-offset:5px}nav .logo{font-size:1.16rem;color:inherit;font-weight:900;text-decoration:none;letter-spacing:-.03em}.logo span,b{color:#ba3128}.logo:before{display:inline-block;vertical-align:.04em;content:"";width:23px;height:14px;background:linear-gradient(90deg,#065886 67%,#fffaed 67% 73%,#065886 73%);border-radius:3px;margin-right:7px;transform:rotate(-16deg)}
-nav a,footer{font-size:.88rem}.eyebrow{color:#065886;font:700 .82rem/1.4 ui-monospace,monospace;letter-spacing:.12em;margin:0 0 .85rem}
-h1,h2,h3{line-height:1.5;text-wrap:pretty}h1{font-size:clamp(1.52rem,5vw,2.35rem);line-height:1.35;letter-spacing:-.035em;margin:0 0 16px}h2{margin:2.15rem 0 .5rem;font-size:1.25rem}p{margin:.48rem 0 1rem}header{padding:2.6rem 0 1.25rem}.hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:25px}.hero img{display:block;width:100%;height:auto;border-radius:18px;border:2px solid #162d45;box-shadow:0 5px #162d45;image-rendering:pixelated}.note{color:#425870;font-size:.9rem}
-details{border-bottom:1px dashed #8193a5;padding:.88rem 0}summary{cursor:pointer;font-weight:700}details p{margin:.68rem 0 .3rem}details[open] summary{color:#065886}
-aside{padding:1.35rem;margin:2.4rem 0 0;background:#fff;border:2px solid #162d45;border-radius:16px;box-shadow:0 4px #162d45}aside h2{margin:0}.button{display:inline-block;border-radius:10px;padding:.58rem 1.35rem;font-weight:700;color:#fff;background:#065886;text-decoration:none}aside small{display:block;margin-top:.65rem;color:#405468}footer{margin:3.2rem auto 0;padding-block:21px 34px;border-top:2px solid #162d45}
-@media(max-width:600px){.hero{grid-template-columns:1fr;gap:8px}header{padding-top:1.9rem}.hero img{width:100%;max-width:400px;margin:auto}nav{gap:8px;flex-wrap:wrap}.logo{line-height:1.4}aside{padding:1rem}}
-</style></head>
-<body><nav aria-label="メイン"><a class="logo" href="./">旅<span>ガチャ</span>きっぷ</a><a href="#contact">お問い合わせ</a></nav><main><header class="hero"><div><p class="eyebrow">TABIGACHA / SUPPORT</p><h1>次の旅先を、<br>ひと回しで。</h1>
-<p>「旅ガチャきっぷ」は、出発駅を選んでガチャを回すと、日本のどこかへ旅するきっかけが届く、iPhone・iPad用アプリです。</p><a href="#faq">使い方とよくある質問へ</a></div>
-<img src="data:image/png;base64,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" alt="海沿いを列車が走る、赤い旅ガチャの画面" width="240" height="184"></header>
-<h2 id="faq">使い方とよくある質問</h2><details><summary>最初の1枚はどうやって引く？</summary><p>ホームのガチャ機か「1回引く」をタップしてください。最初の出発駅は東京駅です。「出発地」をタップすると、駅名や都道府県名で全国91駅から選べます。どの駅からでも、47都道府県の610か所とシークレット1種が抽選の対象です。</p></details>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>サポート | 旅ガチャきっぷ – Natto Apps</title>
+  <meta name="description" content="旅ガチャきっぷの使い方、抽選と10連の仕組み、プレミアムの購入・復元、切符の共有に関するよくある質問とお問い合わせ。">
+  <link rel="canonical" href="https://natto-n.github.io/tabigacha/">
+  <meta name="theme-color" content="#f6f8f5">
+  <link rel="icon" href="/loft/natto.svg" type="image/svg+xml">
+  <link rel="preload" href="/loft/dm-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/loft/site.css">
+  <link rel="stylesheet" href="/loft/docs/help.css">
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("natto-color")==="night")document.documentElement.dataset.theme="night"}catch{}</script>
+  <script defer src="/loft/docs/help.js"></script>
+</head>
+<body id="top" class="doc support">
+  <a href="#main" class="skip" data-ja="本文へ移動" data-en="Skip to content">本文へ移動</a>
+  <header>
+    <div class="wrap head">
+      <a class="identity" href="/" aria-label="Natto Apps ホーム"><img src="/loft/natto.svg" alt="" width="43" height="43">Natto Apps</a>
+      <nav aria-label="メイン" id="menu">
+        <a href="/#apps"><span data-ja="アプリ一覧" data-en="Apps">アプリ一覧</span></a>
+        <a href="/#about"><span data-ja="プロフィール" data-en="About">プロフィール</span></a>
+        <a href="/#contact"><svg class="ic ic-mail" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 6.4 12 13l8.6-6.6M4.8 5h14.4A1.8 1.8 0 0 1 21 6.8v10.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.2V6.8A1.8 1.8 0 0 1 4.8 5Z"></path></svg><span data-ja="お問い合わせ" data-en="Contact">お問い合わせ</span></a>
+      </nav>
+      <div class="settings">
+        <button type="button" class="icon-button" id="theme" aria-label="夜の景色に切り替える"><svg class="ic ic-moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.6 14.7A9 9 0 0 1 9.3 3.4a9.1 9.1 0 1 0 11.3 11.3Z"></path></svg><svg class="ic ic-sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M19 5l-1.4 1.4M5 19l1.4-1.4M19 19l-1.4-1.4"></path></svg></button>
+        <button type="button" class="icon-button" id="menuToggle" aria-expanded="false" aria-controls="menu" aria-label="メニューを開く"><svg class="ic ic-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"></path></svg><svg class="ic ic-cross" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5.2 5.2 13.6 13.6m0-13.6L5.2 18.8"></path></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+  <div class="locale" lang="ja">
+    <div class="hero-help">
+      <div class="wrap doc-hero">
+        <div class="heading">
+          <p class="byline">旅ガチャきっぷ</p>
+          <h1>サポート</h1>
+          
+          <a class="contact-button" href="#contact"><svg class="ic ic-mail" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 6.4 12 13l8.6-6.6M4.8 5h14.4A1.8 1.8 0 0 1 21 6.8v10.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.2V6.8A1.8 1.8 0 0 1 4.8 5Z"></path></svg>お問い合わせ</a>
+        </div>
+        <img class="object" src="/loft/docs/tabi.webp" width="672" height="420" alt="" fetchpriority="high">
+      </div>
+      <div class="wrap doc-switch">
+        <div class="links" role="navigation" aria-label="関連ページ"><a href="index.html" aria-current="page">サポート</a><a href="privacy.html">プライバシーポリシー</a></div>
+      </div>
+    </div>
+    <div class="wrap doc-content" id="body-ja">
+      <aside class="directory-help" aria-label="このページの内容">
+        <details open>
+          <summary>このページの内容</summary>
+          <ul><li class=""><a href="#faq">使い方とよくある質問</a></li><li class=""><a href="#section-2">プレミアムの購入と復元</a></li><li class=""><a href="#section-3">プライバシーについて</a></li><li class=""><a href="#contact">開発者に問い合わせる</a></li></ul>
+        </details>
+      </aside>
+      <article class="reading"><p class="catch">次の旅先を、<br>ひと回しで。</p>
+<p>「旅ガチャきっぷ」は、出発駅を選んでガチャを回すと、日本のどこかへ旅するきっかけが届く、iPhone・iPad用アプリです。</p><a href="#faq">使い方とよくある質問へ</a>
+
+<section><h2 id="faq">使い方とよくある質問</h2><details><summary>最初の1枚はどうやって引く？</summary><p>ホームのガチャ機か「1回引く」をタップしてください。最初の出発駅は東京駅です。「出発地」をタップすると、駅名や都道府県名で全国91駅から選べます。どの駅からでも、47都道府県の610か所とシークレット1種が抽選の対象です。</p></details>
 <details><summary>「また明日」と出たら？</summary><p>無料版の「1回引く」は1日10回です。残り回数は毎日午前0時（日本時間）に戻ります。「広告で10連」は単発とは別に使えます。</p></details>
 <details><summary>広告を見て10連を引くには？</summary><p>「広告で10連」をタップし、抽選確率などを確認してから「広告を視聴して10連を引く」を選びます。最後まで見て広告を閉じると、10枚の切符が順番に開きます。動画広告は1日3回までです。途中で閉じると表示回数は減り、10連は受け取れません。読み込みや表示に失敗したときは回数は減りません。</p></details>
 <details><summary>広告を見終わった後にアプリを閉じてしまった</summary><p>視聴完了が記録され、まだ10連を引いていない場合は、ホームに「受け取り済み」と表示されます。「10連を引く」をタップしてください。すでに抽選が終わっていれば、演出を飛ばしても切符はコレクションに残ります。</p></details>
@@ -26,13 +66,24 @@ aside{padding:1.35rem;margin:2.4rem 0 0;background:#fff;border:2px solid #162d45
 <details><summary>友達に出発駅も伝わりますか？</summary><p>「行き先をSNSでシェア」で送る切符の画像に、出発駅は入りません。「経路を見る」を選んだ場合は、ルート検索のために出発駅と行き先をGoogle マップに渡します。</p></details>
 <details><summary>音を消す、演出を飛ばすには？</summary><p>ホーム右上のスピーカーで効果音を切り替えられます。カプセルの演出中は画面をタップすると結果へ進めます。端末の設定で「視差効果を減らす」を有効にすると、演出を省略できます。</p></details>
 <details><summary>広告はいつ表示されますか？</summary><p>無料版では画面下部にバナー広告が表示されることがあります。動画広告は「広告で10連」から視聴を選んだ場合に表示されます。プレミアムでは広告は表示されません。</p></details>
-<h2>プレミアムの購入と復元</h2>
+</section><section id="section-2"><h2>プレミアムの購入と復元</h2>
 <details><summary>プレミアムで何が変わりますか？</summary><p>1回の購入で、広告なしで単発を何度でも引けます。10連は旅・お土産・方言の3つを合わせて1日5回までです。夜行列車の演出のほか、47都道府県のお土産141種類と方言47種類も集められます。旅先の抽選確率は無料版と同じです。切符やお土産はアプリ内のデジタルカードで、現物の発送や換金はありません。</p></details>
 <details><summary>月額料金はかかりますか？</summary><p>買い切りのため、月額料金はかかりません。ホームの「プレミアムで単発無制限・広告なし」を開き、特典と抽選確率の下にある購入ボタンで、お使いのストアの価格を確認できます。</p></details>
 <details><summary>機種変更したときや購入が反映されないときは？</summary><p>購入時と同じApple AccountでApp Storeにサインインし、通信できる状態でプレミアム画面の一番下にある「購入を復元」をタップしてください。購入の復元で戻るのはプレミアムの利用権です。以前の端末のコレクションや残り回数は引き継がれません。</p></details>
 <p class="note">このページは10連とプレミアムに対応したバージョンの案内です。以前のバージョンでは抽選方法や共有方法が異なり、結果画面を閉じたときに全画面広告が出ることがあります。</p>
-<h2>プライバシーについて</h2><p>端末への保存や広告、外部サービスとの情報のやりとりについては、<a href="privacy.html">プライバシーポリシー</a>をご確認ください。</p><aside id="contact"><h2>開発者に問い合わせる</h2>
+</section><section id="section-3"><h2>プライバシーについて</h2><p>端末への保存や広告、外部サービスとの情報のやりとりについては、<a href="privacy.html">プライバシーポリシー</a>をご確認ください。</p></section><section id="contact" class="reach"><h2>開発者に問い合わせる</h2>
 <p>不具合のご相談は、お使いの機種、OSとアプリのバージョン、どんな操作をしたときに起きたかをお知らせください。パスワードや現在地などは書かずにお送りください。</p>
-<a class="button" href="mailto:natto.appstudio@gmail.com?subject=%E6%97%85%E3%82%AC%E3%83%81%E3%83%A3%E3%81%8D%E3%81%A3%E3%81%B7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
-<small>natto.appstudio@gmail.com</small></aside></main>
-<footer><span>旅ガチャきっぷ</span><a href="privacy.html">プライバシーポリシー</a></footer></body></html>
+<a class="cta" href="mailto:natto.appstudio@gmail.com?subject=%E6%97%85%E3%82%AC%E3%83%81%E3%83%A3%E3%81%8D%E3%81%A3%E3%81%B7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで問い合わせる</a>
+<small>natto.appstudio@gmail.com</small></section></article>
+    </div>
+    <footer>
+      <div class="wrap end">
+        <a class="sign" href="/"><img src="/loft/natto.svg" alt="" width="29" height="29">© 2026 Yuma</a>
+        <a class="related" href="privacy.html">プライバシーポリシー</a>
+        <a class="up" href="#top">ページ上部へ <svg class="ic ic-up" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V4M5.5 10.5 12 4l6.5 6.5"></path></svg></a>
+      </div>
+    </footer>
+  </div>
+  </main>
+</body>
+</html>

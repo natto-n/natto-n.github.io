@@ -3,115 +3,167 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
+  <title>プライバシーポリシー | oto. – Natto Apps</title>
   <meta name="referrer" content="no-referrer">
   <meta name="description" content="5秒の音日記「oto.」で、録音の保存・共有・削除や各種アクセス許可について説明します。">
-  <title>oto. ｜ プライバシーポリシー / Privacy Policy</title>
-  <style>
-    :root{--bg:#fdfbf5;--ink:#1b1c21;--sub:#55595f;--link:#235d9e;--rule:#d6dee4;--accent:#fa4826;--mark:#ffe590}
-    *{box-sizing:border-box}
-    body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.85 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;overflow-wrap:anywhere}
-    main{max-width:46rem;margin:auto;padding:0 1.35rem 2rem}
-    a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.22em}
-    a:focus-visible{outline:3px solid var(--link);outline-offset:4px}
-    #en,#en:target~#ja{display:none}#en:target{display:block}
-    header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-    header{padding:1.6rem 0 1.2rem;border-bottom:1px solid var(--rule)}
-    .logo{font:900 2.8rem/1 ui-rounded,"Arial Rounded MT Bold",system-ui,sans-serif;letter-spacing:-.08em}
-    .logo span{color:var(--accent);margin-left:.02em}
-    header a{font-weight:600;padding:.45rem .8rem;border:1px solid var(--rule);border-radius:2rem;text-decoration:none}
-    h1,h2{line-height:1.45;letter-spacing:-.025em;text-wrap:balance}
-    h1{margin:1.85rem 0 .5rem;font-size:clamp(1.42rem,6.3vw,2.2rem)}
-    h1 span{background:linear-gradient(transparent 74%,var(--mark) 74% 94%,transparent 94%)}
-    .date,footer{font-size:.88rem;color:var(--sub)}
-    .intro{font-size:1.08rem;font-weight:600;margin:1.4rem 0}
-    section{border-top:1px solid var(--rule);padding:1.4rem 0}
-    h2{font-size:1.17rem;margin:0 0 .7rem}
-    p{margin:0}p+p{margin-top:.8rem}
-    footer{padding-top:1.2rem;border-top:1px solid var(--rule)}
-    @media(prefers-color-scheme:dark){:root{--bg:#16171a;--ink:#faf8f0;--sub:#c4c5cc;--link:#99c9ff;--rule:#383a40;--mark:#755723;--accent:#ff7352}}
-  </style>
+  <link rel="canonical" href="https://natto-n.github.io/oto/privacy.html">
+  <meta name="theme-color" content="#f6f8f5">
+  <link rel="icon" href="/loft/natto.svg" type="image/svg+xml">
+  <link rel="preload" href="/loft/dm-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/loft/site.css">
+  <link rel="stylesheet" href="/loft/docs/help.css">
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("natto-color")==="night")document.documentElement.dataset.theme="night"}catch{}</script>
+  <script defer src="/loft/docs/help.js"></script>
 </head>
-<body>
-<main>
-  <article id="en" lang="en" aria-labelledby="title-en">
-    <header><div class="logo">oto<span>.</span></div><a href="#ja" lang="ja" hreflang="ja">日本語</a></header>
-    <h1 id="title-en"><span>Privacy Policy</span></h1>
-    <p class="date">Last updated <time datetime="2026-12-19">December 19, 2026</time></p>
-    <p class="intro">oto. saves your sound diary on your iPhone. You can record and listen without an account. The developer cannot listen to your recordings or view your diary.</p>
-    <section>
+<body id="top" class="doc privacy" data-title-en="Privacy Policy | oto. – Natto Apps">
+  <a href="#main" class="skip" data-ja="本文へ移動" data-en="Skip to content">本文へ移動</a>
+  <header>
+    <div class="wrap head">
+      <a class="identity" href="/" aria-label="Natto Apps ホーム"><img src="/loft/natto.svg" alt="" width="43" height="43">Natto Apps</a>
+      <nav aria-label="メイン" id="menu">
+        <a href="/#apps"><span data-ja="アプリ一覧" data-en="Apps">アプリ一覧</span></a>
+        <a href="/#about"><span data-ja="プロフィール" data-en="About">プロフィール</span></a>
+        <a href="/#contact"><svg class="ic ic-mail" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.4 6.4 12 13l8.6-6.6M4.8 5h14.4A1.8 1.8 0 0 1 21 6.8v10.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 17.2V6.8A1.8 1.8 0 0 1 4.8 5Z"></path></svg><span data-ja="お問い合わせ" data-en="Contact">お問い合わせ</span></a>
+      </nav>
+      <div class="settings">
+        <button type="button" class="icon-button" id="theme" aria-label="夜の景色に切り替える"><svg class="ic ic-moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.6 14.7A9 9 0 0 1 9.3 3.4a9.1 9.1 0 1 0 11.3 11.3Z"></path></svg><svg class="ic ic-sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M19 5l-1.4 1.4M5 19l1.4-1.4M19 19l-1.4-1.4"></path></svg></button>
+        <button type="button" class="icon-button" id="menuToggle" aria-expanded="false" aria-controls="menu" aria-label="メニューを開く"><svg class="ic ic-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"></path></svg><svg class="ic ic-cross" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5.2 5.2 13.6 13.6m0-13.6L5.2 18.8"></path></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+  <div class="locale" lang="en" id="en">
+    <div class="hero-help">
+      <div class="wrap doc-hero">
+        <div class="heading">
+          <p class="byline">oto.</p>
+          <h1 id="title-en">Privacy Policy</h1>
+          <p class="revision">Last updated <time datetime="2026-12-19">December 19, 2026</time></p>
+          
+        </div>
+        <img class="object" src="/loft/docs/oto.webp" width="672" height="420" alt="" fetchpriority="high">
+      </div>
+      <div class="wrap doc-switch">
+        <div class="links" role="navigation" aria-label="Related pages"><a href="index.html#en">Support</a><a href="privacy.html#en" aria-current="page">Privacy Policy</a></div><a class="langs" lang="ja" hreflang="ja" href="#ja"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c5 4 5 14 0 18C7 17 7 7 12 3Z"></path></svg>日本語</a>
+      </div>
+    </div>
+    <div class="wrap doc-content" id="body-en">
+      <aside class="directory-help" aria-label="On this page">
+        <details open>
+          <summary>On this page</summary>
+          <ul><li class=""><a href="#en-section-1">What stays on your device</a></li><li class=""><a href="#en-section-2">Permissions and device features</a></li><li class=""><a href="#en-section-3">When you share</a></li><li class=""><a href="#en-section-4">Keeping and deleting your data</a></li><li class=""><a href="#en-section-5">Ads and external services</a></li><li class=""><a href="#en-section-6">Contact and policy updates</a></li></ul>
+        </details>
+      </aside>
+      <article class="reading"><p class="detail-intro">oto. saves your sound diary on your iPhone. You can record and listen without an account. The developer cannot listen to your recordings or view your diary.</p>
+    <section id="en-section-1">
       <h2>What stays on your device</h2>
       <p>To play and display your diary, oto. stores audio, recording times, durations, waveforms, stickers, favorite marks, labels, handwriting, selected photo stickers and preferences on your device. It has no built-in cloud sync. Your iPhone backup may include app data, depending on your settings.</p>
       <p>oto. does not automatically send diary contents to the developer, advertisers or analytics services. Ask permission before recording someone else's voice.</p>
     </section>
-    <section>
+    <section id="en-section-2">
       <h2>Permissions and device features</h2>
       <p>The microphone records up to five seconds per entry. The photo picker lets you choose individual images for stickers. Saving a video to Photos requires permission to add items. Local notifications are optional reminders. Device tilt animates the charm and is never saved.</p>
       <p>You can change permissions in iPhone Settings and turn reminders off in oto.</p>
     </section>
-    <section>
+    <section id="en-section-3">
       <h2>When you share</h2>
       <p>oto. creates videos, audio files and image cards on your device. Videos and audio files include the selected sounds. Videos can show dates and times, but omit personal photos and custom labels. Image cards are silent and can include photos and custom labels if you choose. Check the preview and recipients before sharing.</p>
       <p>When you choose direct sharing to Instagram Stories, where available, oto. puts the video on the device-only clipboard with a five-minute expiration and opens Instagram. Apps you choose to receive files handle them under their own policies. oto. never posts automatically.</p>
     </section>
-    <section>
+    <section id="en-section-4">
       <h2>Keeping and deleting your data</h2>
       <p>Entries stay until you delete them. Touch and hold a recording to delete it. Deleting the app removes its local data, including settings and designs. Offloading the app keeps its data. The developer cannot recover your diary.</p>
       <p>Temporary export files are removed after use. Files left by an interrupted export are cleaned up on the next launch. Copies in Photos, backups and other apps must be managed separately.</p>
     </section>
-    <section>
+    <section id="en-section-5">
       <h2>Ads and external services</h2>
       <p>The standard build does not request ads or track you across apps. In builds with Google AdMob enabled, Google may process IP addresses, approximate location, device identifiers, ad interactions, app activity and diagnostics for ad delivery, measurement and fraud prevention. Diary content is not provided to the ad service. Where available, use the ad privacy controls in Settings to change your consent.</p>
       <p><a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a></p>
       <p>This page is hosted by GitHub Pages. GitHub logs visitor IP addresses for security. No diary data is included in the link. This page has no ads or analytics scripts.</p>
       <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></p>
     </section>
-    <section>
+    <section id="en-section-6">
       <h2>Contact and policy updates</h2>
-      <p>Developer Yuma Maeda uses your email address, name, message and any attachments only to respond and investigate issues. They are deleted when no longer needed, unless retention is required by law. Your recordings are not attached automatically.</p>
-      <p>For privacy questions or requests to access, correct or delete correspondence, contact <a href="mailto:natto.appstudio@gmail.com?subject=oto.%20Privacy">natto.appstudio@gmail.com</a>. Changes to this policy and its revision date will appear here.</p>
+      <p>Developer Yuma uses your email address, name, message and any attachments only to respond and investigate issues. They are deleted when no longer needed, unless retention is required by law. Your recordings are not attached automatically.</p>
+      <p>For privacy questions or requests to access, correct or delete correspondence, contact <a href="mailto:natto.appstudio@gmail.com?subject=oto.%20Privacy" class="mail-link">natto.appstudio@gmail.com</a>. Changes to this policy and its revision date will appear here.</p>
     </section>
-    <footer><span>© 2026 Yuma Maeda</span><a href="#en">Back to top</a></footer>
+    
   </article>
-  <article id="ja" lang="ja" aria-labelledby="title-ja">
-    <header><div class="logo">oto<span>.</span></div><a href="#en" lang="en" hreflang="en">English</a></header>
-    <h1 id="title-ja"><span>プライバシーポリシー</span></h1>
-    <p class="date">最終更新日　<time datetime="2026-12-19">2026年12月19日</time></p>
-    <p class="intro">oto. は、音の日記をお使いのiPhoneに保存します。録音や再生にアカウント登録は不要です。開発者が日記を見たり、録音を聴いたりすることはできません。</p>
-    <section>
+    </div>
+    <footer>
+      <div class="wrap end">
+        <a class="sign" href="/"><img src="/loft/natto.svg" alt="" width="29" height="29">© 2026 Yuma</a>
+        <a class="related" href="index.html#en">Support</a>
+        <a class="up" href="#en">Back to top <svg class="ic ic-up" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V4M5.5 10.5 12 4l6.5 6.5"></path></svg></a>
+      </div>
+    </footer>
+  </div>
+  <div class="locale" lang="ja" id="ja">
+    <div class="hero-help">
+      <div class="wrap doc-hero">
+        <div class="heading">
+          <p class="byline">oto.</p>
+          <h1 id="title-ja">プライバシーポリシー</h1>
+          <p class="revision">最終更新日　<time datetime="2026-12-19">2026年12月19日</time></p>
+          
+        </div>
+        <img class="object" src="/loft/docs/oto.webp" width="672" height="420" alt="" fetchpriority="high">
+      </div>
+      <div class="wrap doc-switch">
+        <div class="links" role="navigation" aria-label="関連ページ"><a href="index.html">サポート</a><a href="privacy.html" aria-current="page">プライバシーポリシー</a></div><a class="langs" lang="en" hreflang="en" href="#en"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c5 4 5 14 0 18C7 17 7 7 12 3Z"></path></svg>English</a>
+      </div>
+    </div>
+    <div class="wrap doc-content" id="body-ja">
+      <aside class="directory-help" aria-label="このページの内容">
+        <details open>
+          <summary>このページの内容</summary>
+          <ul><li class=""><a href="#section-1">端末に保存するもの</a></li><li class=""><a href="#section-2">アクセス許可と端末の機能</a></li><li class=""><a href="#section-3">音や画像を共有するとき</a></li><li class=""><a href="#section-4">保存期間と削除方法</a></li><li class=""><a href="#section-5">広告と外部サービス</a></li><li class=""><a href="#section-6">お問い合わせと変更のお知らせ</a></li></ul>
+        </details>
+      </aside>
+      <article class="reading"><p class="detail-intro">oto. は、音の日記をお使いのiPhoneに保存します。録音や再生にアカウント登録は不要です。開発者が日記を見たり、録音を聴いたりすることはできません。</p>
+    <section id="section-1">
       <h2>端末に保存するもの</h2>
       <p>日記の表示と再生のため、録音した音声、録音日時、長さ、波形、シール、お気に入り、ラベル、手書きの内容、シール用に選んだ写真の加工画像、各種設定を端末に保存します。アプリ独自のクラウド同期機能はありません。iPhoneの設定によっては、端末のバックアップにアプリのデータが含まれる場合があります。</p>
       <p>日記の内容を開発者、広告事業者、アクセス解析サービスに自動で送信することはありません。ほかの人の声を録音するときは、あらかじめ相手の許可を得てください。</p>
     </section>
-    <section>
+    <section id="section-2">
       <h2>アクセス許可と端末の機能</h2>
       <p>マイクは1回最長5秒の録音に使います。写真をシールにするときは、写真選択画面で選んだ画像を読み込みます。動画を「写真」に保存するときは、写真への追加許可を求めます。</p>
       <p>通知は希望した時刻に端末内でリマインダーを表示するために使います。端末の傾きはチャームを揺らすために使い、記録しません。各種許可はiPhoneの「設定」で変更できます。リマインダーはアプリの設定から停止できます。</p>
     </section>
-    <section>
+    <section id="section-3">
       <h2>音や画像を共有するとき</h2>
       <p>動画、音声ファイル、シェアカードは端末内で作成します。動画と音声ファイルには選んだ録音が入ります。動画には日付と時刻を表示できますが、個人の写真や自作ラベルは入りません。静止画のカードに音声は入らず、設定によって写真や自作ラベルを含められます。共有前に内容と送り先をご確認ください。</p>
       <p>Instagramストーリーズへの直接共有を利用できる場合、この機能を選ぶと、端末内に限定したクリップボードに有効期限を5分に設定して動画を置き、Instagramを開きます。自動で投稿することはありません。受け渡したデータには、共有先のサービスのプライバシーポリシーが適用されます。</p>
     </section>
-    <section>
+    <section id="section-4">
       <h2>保存期間と削除方法</h2>
       <p>録音は削除するまで保存されます。ホームで録音を長押しし、「削除」を選ぶと1件ずつ消せます。設定や着せ替えを含めて端末内のデータをまとめて消すには、iPhoneで「アプリを削除」を選んでください。「アプリを取り除く」ではデータが残ります。開発者による日記の復元はできません。</p>
       <p>共有用の一時ファイルは使用後に削除します。強制終了などで残った場合は、次回起動時に削除します。「写真」に保存した動画、バックアップ、共有先に渡ったコピーは、それぞれの保存先で管理してください。</p>
     </section>
-    <section>
+    <section id="section-5">
       <h2>広告と外部サービス</h2>
       <p>通常版では広告リクエストを送らず、ほかのアプリやサイトをまたぐ追跡も行いません。Google AdMobを有効にした版では、広告の配信、効果測定、不正防止などのため、GoogleがIPアドレス、おおよその位置情報、端末識別子、広告の表示や操作、アプリの利用状況、診断情報を取り扱う場合があります。日記の内容を広告配信に使うことはありません。広告の同意を変更できる場合は、アプリの設定に「広告のプライバシー設定」が表示されます。</p>
       <p><a href="https://policies.google.com/privacy?hl=ja">Googleのプライバシーポリシー</a></p>
       <p>このページはGitHub Pagesで公開しています。GitHubは安全管理のために訪問者のIPアドレスを記録・保存します。リンクに日記の内容は含まれません。このページには広告やアクセス解析を設置していません。</p>
       <p><a href="https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement">GitHubのプライバシーに関する声明</a></p>
     </section>
-    <section>
+    <section id="section-6">
       <h2>お問い合わせと変更のお知らせ</h2>
-      <p>開発者のYuma Maedaは、お問い合わせで受け取ったメールアドレス、お名前、本文、添付ファイルを、回答と不具合の調査に必要な範囲で使います。法令で保存が必要な場合を除き、対応に必要がなくなり次第、削除します。録音が自動で添付されることはありません。</p>
-      <p>情報の取り扱いについてのご質問や、お問い合わせ情報の開示・訂正・削除のご依頼は、<a href="mailto:natto.appstudio@gmail.com?subject=oto.%20Privacy">natto.appstudio@gmail.com</a> までお寄せください。内容を変更する場合は、このページと更新日を改めます。</p>
+      <p>開発者のYumaは、お問い合わせで受け取ったメールアドレス、お名前、本文、添付ファイルを、回答と不具合の調査に必要な範囲で使います。法令で保存が必要な場合を除き、対応に必要がなくなり次第、削除します。録音が自動で添付されることはありません。</p>
+      <p>情報の取り扱いについてのご質問や、お問い合わせ情報の開示・訂正・削除のご依頼は、<a href="mailto:natto.appstudio@gmail.com?subject=oto.%20Privacy" class="mail-link">natto.appstudio@gmail.com</a> までお寄せください。内容を変更する場合は、このページと更新日を改めます。</p>
     </section>
-    <footer><span>© 2026 Yuma Maeda</span><a href="#ja">ページ上部へ</a></footer>
+    
   </article>
-</main>
+    </div>
+    <footer>
+      <div class="wrap end">
+        <a class="sign" href="/"><img src="/loft/natto.svg" alt="" width="29" height="29">© 2026 Yuma</a>
+        <a class="related" href="index.html">サポート</a>
+        <a class="up" href="#ja">ページ上部へ <svg class="ic ic-up" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V4M5.5 10.5 12 4l6.5 6.5"></path></svg></a>
+      </div>
+    </footer>
+  </div>
+  </main>
 </body>
 </html>
